@@ -9,7 +9,7 @@ version=1.100.1
 _date=2026-10-01
 _rustc=1.99.0
 _cargo=$_rustc
-release=1
+release=2
 
 ARCH=$(uname -m)
 BABI="gnu"
@@ -121,12 +121,12 @@ tools = ["cargo",
   "clippy",
   "rustfmt",
   "analysis",
-  "src",
   "rust-demangler",
   "rust-analyzer",
   "rust-analyzer-proc-macro-srv",
   "rustdoc",
-  "rust-src"]
+  "rust-src",
+  "rustc-dev"]
 docs = false
 extended = true
 sanitizers = true
