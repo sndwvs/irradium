@@ -193,8 +193,8 @@ f:d11b4ede6e313538177e3738e24c93ae:qt5/qt-everywhere-opensource-src-5.15.19-kf5-
 f:41931d9252970e63ee5e0cd20d871a57:qt5/qtbase-5.15.19-fix-missing-qtsan-include.patch
 f:608f84e8cce89e85eae96d92c6281488:qt5/.footprint.aarch64
 f:d94318577cd48f19d6b7e4355fb3da0f:qt5/.signature.aarch64
-f:171011d4fd47df9296f730a859b3c73b:qt5/.footprint.riscv64
-f:e06897f69883bb586aa84d03468e3536:qt5/.signature.riscv64
+f:5bec47698969926a66233c25a1a54f84:qt5/.footprint.riscv64
+f:b5a1390dd66710ff16310175bd7c4a0d:qt5/.signature.riscv64
 f:6a3b37401d78735d427832419c15824c:gobject-introspection/.footprint.aarch64
 f:573d6fee048e01b3e0a10d18c9854b28:gobject-introspection/.footprint.riscv64
 f:f084746f364f164445784132cd1b98c2:gobject-introspection/.signature.aarch64
