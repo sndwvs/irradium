@@ -26,7 +26,7 @@
    # Enable the native TypeScript compiler (tsgo) instead of the JS-based one.
    # TODO(crbug.com/423789047): Remove this flag once fully committed to v7.
 -  use_typescript_go = true
-+  use_typescript_go = false
++  use_typescript_go = true
  
    # Enable the WebUI tab strip new tab button
    # (chrome://tabstrip-ntb.top-chrome).
