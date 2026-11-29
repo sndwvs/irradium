@@ -65,8 +65,6 @@ build() {
       #[libvpx]=libvpx
       [libwebp]=libwebp
       [libxml]=libxml2
-      # https://gitlab.archlinux.org/archlinux/packaging/packages/libxslt/-/merge_requests/1
-      # unbundle again once the above MR is merged
       #[libxslt]=libxslt
       #[openh264]=openh264
       [opus]=opus
