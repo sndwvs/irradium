@@ -4,18 +4,9 @@
 # Depends on: nodejs
 
 name=typescript-bin
-version=7.0.2
+version=6.0.3
 release=1
-
-# node -p 'process.arch'
-case "$(uname -m)" in
-  aarch64) _node_platform="arm64" ;;
-  armhf|armv7) _node_platform="arm" ;;
-  riscv64) _node_platform="riscv64" ;;
-  x86_64) _node_platform="x64" ;;
-esac
-
-source=(https://github.com/microsoft/TypeScript/releases/download/v$version/typescript-linux-${_node_platform}.tgz)
+source=(https://github.com/microsoft/TypeScript/releases/download/v$version/typescript-$version.tgz)
 
 build() {
   builddir="$SRC/package"
