@@ -426,7 +426,7 @@ f:237af449d5bfb29c89c720c22a8ce0d4:ungoogled-chromium/patches/chromium-152-unbun
 f:1c9d115fad1b163eb9dabf0d5f4deca5:ungoogled-chromium/patches/chromium-153-hermetic-python.patch
 f:b97fed4427571bae7b7a5967fa07b20c:ungoogled-chromium/patches/chromium-153-iamf-tools-unbundled-opus.patch
 f:2dd44c72ad583b8fe387a965ce9d9a01:ungoogled-chromium/patches/chromium-155-use-system-esbuild.patch
-f:820df1af7d7de5866fd0edb2acd7b812:ungoogled-chromium/patches/chromium-157-typescript.patch
+f:863c1aef61789f5577ebd74ab00ce4e8:ungoogled-chromium/patches/chromium-157-typescript.patch
 f:125f67c1bcbfbd3d6232606152c8426f:ungoogled-chromium/patches/chromium-158-isolatedDeclarations.patch
 f:4f967b83f79aeac67a4b9fd3a4bf6d67:ungoogled-chromium/patches/chromium-158-revert-gn-check-includes.patch
 f:24ea2b2ae799520979daa5a8a80e9514:ungoogled-chromium/patches/compiler-rt-adjust-paths.patch
