@@ -1,7 +1,7 @@
 # Description: A lightweight approach to removing Google web service dependency
 # URL: https://github.com/ungoogled-software/ungoogled-chromium
 # Maintainer: mara, mara at fail dot pp dot ua
-# Depends on: gtk3 nss brotli alsa-lib xdg-utils cups libgcrypt ttf-liberation dbus pulseaudio pciutils libva libffi desktop-file-utils hicolor-icon-theme krb5 python3 gn go ninja clang lld gperf nodejs opus git rust rust-bindgen typescript-go esbuild
+# Depends on: gtk3 nss brotli alsa-lib xdg-utils cups libgcrypt ttf-liberation dbus pulseaudio pciutils libva libffi desktop-file-utils hicolor-icon-theme krb5 python3 gn go ninja clang lld gperf nodejs opus git rust rust-bindgen typescript esbuild
 
 name=ungoogled-chromium
 version=158.0.8127.88
