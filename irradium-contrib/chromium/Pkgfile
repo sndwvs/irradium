@@ -426,7 +426,7 @@ build() {
     # https://github.com/chromium/chromium/blob/160.0.8155.1/chrome/browser/shell_integration_linux.cc#L604
     for size in 16 24 32 48 64 128 256; do
       ln -sv chromium.png \
-        "$pkgdir/usr/share/icons/hicolor/${size}x${size}/apps/chromium-browser.png"
+        "$PKG/usr/share/icons/hicolor/${size}x${size}/apps/chromium-browser.png"
     done
 
     # Install a wrapper script:
