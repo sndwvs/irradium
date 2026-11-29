@@ -163,7 +163,7 @@ build() {
     mkdir -p third_party/node/linux/node-linux-x64/bin \
              third_party/jdk/current/bin \
              third_party/rust-toolchain/bin \
-             third_party/dawn/tools/golang/linux-amd64/bin \
+             third_party/dawn/tools/golang/linux-arm64/bin \
              third_party/dawn/tools/golang/linux-riscv64/bin \
              third_party/rust-toolchain/crubit/lib/third_party/
 
