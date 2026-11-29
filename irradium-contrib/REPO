@@ -414,7 +414,7 @@ f:92a79d9005b5bef511da9c853a9afb9c:ungoogled-chromium/chromium.default
 f:218fe7585674cf5d68a0d7c2e7281274:ungoogled-chromium/chromium.sh
 f:d69b9720ab4ab6d5f961d5c1b227484d:ungoogled-chromium/.footprint
 f:d0b69ab9687900b9f1bbe56d4552aa0a:ungoogled-chromium/.signature
-f:b599f4a778560368607598fd4543e0f6:ungoogled-chromium/Pkgfile
+f:4fe8ff0bb6bef83725a6708dabc911ed:ungoogled-chromium/Pkgfile
 f:c171c578fd3b0af7342a36c02972d6ed:ungoogled-chromium/patches/0001-Run-blink-bindings-generation-single-threaded.patch
 f:eaccde81e6ff3045858a7d18af7e091e:ungoogled-chromium/patches/0002-Fix-distcc.patch
 f:883f63f2765d2eea97565e7ddf5c1834:ungoogled-chromium/patches/chromium-138-nodejs-version-check.patch
