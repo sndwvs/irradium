@@ -1,34 +1,35 @@
 # Description: Chromium web browser
 # URL: https://www.chromium.org/Home
 # Maintainer: mara, mara at fail dot pp dot ua
-# Depends on: gtk3 nss brotli alsa-lib xdg-utils cups libgcrypt ttf-liberation dbus pulseaudio pciutils libva libffi desktop-file-utils hicolor-icon-theme krb5 python3 gn go ninja clang lld gperf nodejs opus git rust rust-bindgen typescript
+# Depends on: gtk3 nss brotli alsa-lib xdg-utils cups libgcrypt ttf-liberation dbus pulseaudio pciutils libva libffi desktop-file-utils hicolor-icon-theme krb5 python3 gn go ninja clang lld gperf nodejs opus git rust rust-bindgen typescript-go esbuild
 
 name=chromium
-version=153.0.8010.36
+version=158.0.8127.88
 release=1
+# Check the CRUBIT_REVISION found in tools/rust/update_rust.py
+_crubit_rev=d757594f6f7ac27c0cf9c8ea63d9136f8e1f77ae
 source=(https://commondatastorage.googleapis.com/chromium-browser-official/$name-$version.tar.xz
+        https://github.com/google/crubit/archive/${_crubit_rev}.tar.gz
         chromium.default chromium.sh
-        patches/enable-widevine-arm64.patch
-        patches/0001-Run-blink-bindings-generation-single-threaded.patch
-        patches/0002-Fix-distcc.patch
-        patches/use-oauth2-client-switches-as-default.patch
-        patches/compiler-rt-adjust-paths.patch
-        patches/increase-fortify-level.patch
         patches/chromium-138-nodejs-version-check.patch
         patches/chromium-145-fix-SYS_SECCOMP.patch
-        patches/chromium-147-revert-clang-no-lifetime-dse-flag.patch
         patches/chromium-147-rust-1.95-bytemuck.patch
-        patches/chromium-149-drop-unknown-clang-flag.patch
-        patches/chromium-149-use-of-undeclared-identifier-ERROR.patch
-        patches/chromium-149-build-with-wasm-rollup.patch
+        patches/chromium-147-simdutf-8.0-base-char.patch
         patches/chromium-150-revert-avx-flag-change.patch
-        patches/chromium-152-fix-gn-no-public_inputs.patch
         patches/chromium-152-unbundle-minizip-undo-unicode.patch
         patches/chromium-152-unbundle-opus-devtools.patch
         patches/chromium-153-hermetic-python.patch
         patches/chromium-153-iamf-tools-unbundled-opus.patch
-        patches/chromium-153-typescript.patch
-        patches/chromium-153-crubit.patch
+        patches/chromium-155-use-system-esbuild.patch
+        patches/chromium-158-isolatedDeclarations.patch
+        patches/chromium-157-typescript.patch
+        patches/chromium-158-revert-gn-check-includes.patch
+        patches/compiler-rt-adjust-paths.patch
+        patches/increase-fortify-level.patch
+        patches/enable-widevine-arm64.patch
+        patches/use-oauth2-client-switches-as-default.patch
+        patches/0001-Run-blink-bindings-generation-single-threaded.patch
+        patches/0002-Fix-distcc.patch
 )
 
 build() {
@@ -47,11 +48,13 @@ build() {
     declare -gA _system_libs=(
       #[brotli]=brotli
       #[dav1d]=dav1d
-      #[ffmpeg]=ffmpeg
+      #[double-conversion]=double-conversion
+      #[ffmpeg]=ffmpeg    # YouTube playback stopped working in Chromium 120
       [flac]=flac
       [fontconfig]=fontconfig
       [freetype]=freetype2
       #[harfbuzz]=harfbuzz
+      #[highway]=highway
       #[icu]=icu
       #[jsoncpp]=jsoncpp  # needs libstdc++
       #[libaom]=aom
@@ -62,10 +65,13 @@ build() {
       #[libvpx]=libvpx
       [libwebp]=libwebp
       [libxml]=libxml2
-      [libxslt]=libxslt
+      # https://gitlab.archlinux.org/archlinux/packaging/packages/libxslt/-/merge_requests/1
+      # unbundle again once the above MR is merged
+      #[libxslt]=libxslt
       #[openh264]=openh264
       [opus]=opus
       #[re2]=re2          # needs libstdc++
+      #[simdutf]=simdutf
       #[snappy]=snappy    # needs libstdc++
       #[woff2]=woff2      # needs libstdc++
       [zlib]=minizip
@@ -88,6 +94,7 @@ build() {
     patch -Np1 -i $SRC/0002-Fix-distcc.patch
     export ALARM_NINJA_JOBS="16"
     export MAKEFLAGS="-j16"
+    rm buildtools/linux64/gn
 
     # https://crbug.com/893950
     sed -i -e 's/\<xmlMalloc\>/malloc/' -e 's/\<xmlFree\>/free/' \
@@ -112,35 +119,20 @@ build() {
     # Increase _FORTIFY_SOURCE level to match Arch's default flags
     patch -Np1 -i $SRC/increase-fortify-level.patch
 
-    # clang 22 lacks -fsanitize-ignore-for-ubsan-feature, which is needed to use
-    # -fsanitize=array-bounds without triggering UBSan feature detection. Without
-    # feature detection suppression, V8 compiles in __sanitizer_set_death_callback
-    # calls that require the UBSan runtime, which is not linked in a trap-mode
-    # build. Drop the entire sanitize_c_array_bounds cflags block.
-    # Can be dropped when arch has LLVM 23.
-    patch -Np1 -i $SRC/chromium-149-drop-unknown-clang-flag.patch
-
-    # Causes a build failure with our clang version
-    patch -Np1 -i $SRC/chromium-147-revert-clang-no-lifetime-dse-flag.patch
-
     # https://crbug.com/456218403
     patch -Np1 -i $SRC/chromium-145-fix-SYS_SECCOMP.patch
-
-    patch -Np1 -i $SRC/chromium-149-build-with-wasm-rollup.patch
 
     patch -Np1 -i $SRC/chromium-147-rust-1.95-bytemuck.patch
 
     # enable widevine for arm64
     patch -Np1 -i $SRC/enable-widevine-arm64.patch
 
-    patch -Np1 -i $SRC/chromium-149-use-of-undeclared-identifier-ERROR.patch
-
     # Fix issue about missing AVX functions
     # Credit: https://github.com/ungoogled-software/ungoogled-chromium/pull/3837
     patch -Np1 -i $SRC/chromium-150-revert-avx-flag-change.patch
 
-    # Just the reverted commit 8dab8b761385b7946588232e4e2a8c116f9293c3
-    patch -Np1 -i "$SRC/chromium-152-fix-gn-no-public_inputs.patch" -d third_party/devtools-frontend/src
+    # To unbundle simdutf
+    patch -Np1 -i $SRC/chromium-147-simdutf-8.0-base-char.patch
 
     patch -Np1 -i $SRC/chromium-152-unbundle-minizip-undo-unicode.patch
 
@@ -155,33 +147,48 @@ build() {
     # for the unbundled system Opus build
     patch -Np1 -i $SRC/chromium-153-iamf-tools-unbundled-opus.patch
 
+    patch -Np1 -i $SRC/chromium-155-use-system-esbuild.patch
+
+    patch -Np1 -i $SRC/chromium-158-isolatedDeclarations.patch
+
     # Work around TypeScript becoming a build dependency: disable tsgo for the
     # WebUI and point devtools at the system tsc binary
     # https://github.com/ungoogled-software/ungoogled-chromium/pull/3946
-    patch -Np1 -i $SRC/chromium-153-typescript.patch
+    patch -Np1 -i $SRC/chromium-157-typescript.patch
 
-    patch -Np1 -i $SRC/chromium-153-crubit.patch
+    patch -Np1 -i $SRC/chromium-158-revert-gn-check-includes.patch
+
+    # The unbundled brotli doesn't provide brotli:headers
+    sed -i '/brotli:headers/ d' third_party/pdfium/core/fxcodec/BUILD.gn
 
     # Link to system tools required by the build
     mkdir -p third_party/node/linux/node-linux-x64/bin \
              third_party/jdk/current/bin \
              third_party/rust-toolchain/bin \
-             third_party/dawn/tools/golang/linux-arm64/bin
+             third_party/dawn/tools/golang/linux-amd64/bin \
+             third_party/dawn/tools/golang/linux-riscv64/bin \
+             third_party/rust-toolchain/crubit/lib/third_party/
 
     rm -rf third_party/node/linux/node-linux-x64/bin/*
     ln -s /usr/bin/node third_party/node/linux/node-linux-x64/bin/
     #ln -s /usr/bin/java third_party/jdk/current/bin/
-    ln -s $(whereis java | sed 's:\s:\n:g' | grep bin) third_party/jdk/current/bin/
+    ln -s $(whereis java | cut -d ' ' -f2 | xargs -I {} find {} -type d -name bin)/* third_party/jdk/current/bin/
     if (( !_manual_clone )); then
         rm -rf third_party/rust-toolchain/bin/*
         ln -s /usr/bin/rustc third_party/rust-toolchain/bin/
         rm -rf third_party/dawn/tools/golang/linux-arm64/bin/*
         ln -s /usr/bin/go third_party/dawn/tools/golang/linux-arm64/bin/
+        rm -rf third_party/dawn/tools/golang/linux-riscv64/bin/*
+        ln -s /usr/bin/go third_party/dawn/tools/golang/linux-riscv64/bin/
+        ln -s "$SRC/crubit-${_crubit_rev}" third_party/rust-toolchain/crubit/lib/third_party/crubit
     fi
 
     # remove x86_64 binary and use our own
     rm -f third_party/gperf/cipd/bin/gperf
     ln -s /usr/bin/gperf third_party/gperf/cipd/bin/
+
+    rm -rf third_party/devtools-frontend/src/node_modules/esbuild/
+    ln -s /usr/lib/node_modules/esbuild/ third_party/devtools-frontend/src/node_modules/esbuild
 
     if (( !_system_clang )); then
         # Use prebuilt rust as system rust cannot be used due to the error:
@@ -196,12 +203,19 @@ build() {
     # *should* do what the remove_bundled_libraries.py script does, with the
     # added benefit of not having to list all the remaining libraries
     for _lib in ${_unwanted_bundled_libs[@]}; do
-        find "third_party/$_lib" -type f \
-          \! -path "third_party/$_lib/chromium/*" \
-          \! -path "third_party/$_lib/google/*" \
-          \! -path "third_party/harfbuzz-ng/utils/hb_scoped.h" \
-          \! -regex '.*\.\(gn\|gni\|isolate\)' \
-          -delete
+        # Most bundled libraries live under `third_party/<lib>`, but
+        # `double-conversion` is located under `base/third_party/double_conversion`
+        local _dir="third_party/$_lib"
+        if [[ ! -d "${_dir}" ]]; then
+            _dir="base/third_party/${_lib//-/_}"
+        fi
+
+        find "$_dir" -type f \
+            \! -path "$_dir/chromium/*" \
+            \! -path "$_dir/google/*" \
+            \! -path "third_party/harfbuzz-ng/utils/hb_scoped.h" \
+            \! -regex '.*\.\(gn\|gni\|isolate\)' \
+            -delete
     done
 
     python3 build/linux/unbundle/replace_gn_files.py \
@@ -213,6 +227,10 @@ build() {
           -s third_party/dawn --revision gpu/webgpu/DAWN_VERSION \
           --header gpu/webgpu/dawn_commit_hash.h
     fi
+
+    pushd ../crubit-${_crubit_rev}
+    cargo fetch --locked --target host-tuple
+    popd
 
     if (( _system_clang )); then
       export CC=clang
@@ -226,6 +244,9 @@ build() {
       export AR=$_clang_path/llvm-ar
       export NM=$_clang_path/llvm-nm
     fi
+
+    # /usr for pkgutils managed rust
+    _rust_sysroot="/usr"
 
     _flags=(
       'custom_toolchain="//build/toolchain/linux/unbundle:default"'
@@ -243,8 +264,6 @@ build() {
       #'rtc_use_pipewire=true'
       'link_pulseaudio=true'
       'use_custom_libcxx=true' # https://github.com/llvm/llvm-project/issues/61705
-      'use_qt5=false'
-      'use_qt6=false'
       'use_gold=false'
       'use_sysroot=false'
       'use_system_libffi=true'
@@ -253,9 +272,11 @@ build() {
       'use_vaapi=false'
       'use_v4l2_codec=true'
       'use_av1_hw_decoder=true'
-      'enable_rust=true'
+      'use_qt5=false'
+      'use_qt6=false'
       "google_api_key=\"$_google_api_key\""
       'use_clang_modules=false'
+      'rust_crubit_root="//third_party/rust-toolchain/crubit/"'
     )
 
     if [[ -n ${_system_libs[icu]+set} ]]; then
@@ -263,14 +284,17 @@ build() {
     fi
 
     if (( _system_clang )); then
-        local _clang_version=$(
+      _clang_version=$(
           clang --version | grep -m1 version | sed 's/.* \([0-9]\+\).*/\1/')
+      _site_packages=$(python3 -c "import site; print(site.getsitepackages()[0])")
 
       _flags+=(
         'clang_base_path="/usr"'
         'clang_use_chrome_plugins=false'
         "clang_version=\"$_clang_version\""
         'chrome_pgo_phase=0' # needs newer clang to read the bundled PGO profile
+        'v8_metagen_libclang_so="/usr/lib/libclang.so"'
+        "v8_metagen_libclang_bindings_dir=\"$_site_packages\""
       )
 
       # Allow the use of nightly features with stable Rust compiler
@@ -278,9 +302,10 @@ build() {
       export RUSTC_BOOTSTRAP=1
 
       _flags+=(
-        'rust_sysroot_absolute="/usr"'
+        "rust_sysroot_absolute=\"$_rust_sysroot\""
         'rust_bindgen_root="/usr"'
         "rustc_version=\"$(rustc --version | awk '{ print $2 ;}')\""
+        'added_rust_stdlib_libs=["addr2line","adler2","gimli","miniz_oxide"]'
       )
     fi
 
@@ -320,6 +345,17 @@ build() {
         CXXFLAGS="${CXXFLAGS/-march=*([^ ]) }"
     fi
 
+    (
+        pushd ../crubit-${_crubit_rev}
+        _rustc_libs="$_rust_sysroot/lib/rustlib/$(rustc --print host-tuple)/lib"
+        export CARGO_TARGET_DIR=target
+        export RUSTC_BOOTSTRAP=1
+        export RUSTFLAGS+=" -Clink-args=-Wl,-z,origin -Clink-args=-Wl,-rpath,$_rustc_libs"
+        cargo build --frozen --release -p cc_bindings_from_rs --bin cc_bindings_from_rs
+        install -Dm755 -t ../chromium-$version/third_party/rust-toolchain/crubit/bin/ target/release/cc_bindings_from_rs
+        popd
+    )
+
     gn gen out/Release --args="${_flags[*]}"
     ninja -C out/Release chrome chrome_sandbox chromedriver.unstripped
 
@@ -334,7 +370,9 @@ build() {
     sed -i \
       -e 's/@@MENUNAME/Chromium/g' \
       -e 's/@@PACKAGE/chromium/g' \
-      -e 's/@@usr_bin_symlink_name/chromium/g' \
+      -e 's/@@desktop_exec/chromium/g' \
+      -e 's/@@desktop_icon/chromium/g' \
+      -e 's/@@startup_wm_class/chromium/g' \
       -e 's|@@uri_scheme|x-scheme-handler/chromium;|g' \
       -e 's/@@extra_desktop_entries//g' \
       "$PKG/usr/share/applications/chromium.desktop" \
@@ -384,6 +422,13 @@ build() {
         "$PKG/usr/share/icons/hicolor/${size}x${size}/apps/chromium.png"
     done
 
+    # chromium uses the icon name "chromium-browser" internally
+    # https://github.com/chromium/chromium/blob/160.0.8155.1/chrome/browser/shell_integration_linux.cc#L604
+    for size in 16 24 32 48 64 128 256; do
+      ln -sv chromium.png \
+        "$pkgdir/usr/share/icons/hicolor/${size}x${size}/apps/chromium-browser.png"
+    done
+
     # Install a wrapper script:
     install -D -m0755 $SRC/${name}.sh $PKG/usr/bin/${name}
     sed \
@@ -401,5 +446,4 @@ build() {
       -e "s/@CRUSERFLAGS@/${CRUSERFLAGS}/g" \
       -e "s/@LIBDIRSUFFIX@//g" \
       > $PKG/etc/${name}/00-default.conf
-
 }
