@@ -152,7 +152,7 @@ build() {
     # Work around TypeScript becoming a build dependency: disable tsgo for the
     # WebUI and point devtools at the system tsc binary
     # https://github.com/ungoogled-software/ungoogled-chromium/pull/3946
-    patch -Np1 -i $SRC/chromium-157-typescript.patch
+    #patch -Np1 -i $SRC/chromium-157-typescript.patch
 
     patch -Np1 -i $SRC/chromium-158-revert-gn-check-includes.patch
 
