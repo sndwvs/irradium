@@ -3,14 +3,14 @@
 # Maintainer: mara, mara at fail dot pp dot ua
 # Depends on: nodejs
 
-name=typescript-bin
+name=typescript
 version=6.0.3
 release=1
 source=(https://github.com/microsoft/TypeScript/releases/download/v$version/typescript-$version.tgz)
 
 build() {
   builddir="$SRC/package"
-  destdir="usr/share/node_modules/${name/-bin/}"
+  destdir="usr/share/node_modules/$name"
 
   mkdir -p "$PKG"/$destdir
   cp -R "$builddir"/* "$PKG"/$destdir/
