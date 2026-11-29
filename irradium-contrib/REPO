@@ -188,7 +188,7 @@ f:24ea2b2ae799520979daa5a8a80e9514:chromium/patches/compiler-rt-adjust-paths.pat
 f:f932a174838a87a8b8db11b37c9eec87:chromium/patches/enable-widevine-arm64.patch
 f:8f6657577ad6609a22f2f7efe2fa237f:chromium/patches/increase-fortify-level.patch
 f:2acfad339649ffd410df9cfeaa31a79f:chromium/patches/use-oauth2-client-switches-as-default.patch
-f:b29069ee01ac12e3751f7794b113a7e5:chromium/Pkgfile
+f:fcd8fb51486ba186663bdcc92fdcc1bd:chromium/Pkgfile
 f:11bd688b8299ebc1e42287a5b312d114:deadbeef/post-install
 f:05cf28c1983e02446cd3b16f94e9c135:deadbeef/.footprint
 f:6afa9cc4d4b3dbe424e513a5618a540e:deadbeef/.signature
@@ -414,7 +414,7 @@ f:92a79d9005b5bef511da9c853a9afb9c:ungoogled-chromium/chromium.default
 f:218fe7585674cf5d68a0d7c2e7281274:ungoogled-chromium/chromium.sh
 f:d69b9720ab4ab6d5f961d5c1b227484d:ungoogled-chromium/.footprint
 f:d0b69ab9687900b9f1bbe56d4552aa0a:ungoogled-chromium/.signature
-f:3ac82b640faa4b7eded5ed76cb7776ef:ungoogled-chromium/Pkgfile
+f:153fc8b48022bf88923d3f393daf34b0:ungoogled-chromium/Pkgfile
 f:c171c578fd3b0af7342a36c02972d6ed:ungoogled-chromium/patches/0001-Run-blink-bindings-generation-single-threaded.patch
 f:eaccde81e6ff3045858a7d18af7e091e:ungoogled-chromium/patches/0002-Fix-distcc.patch
 f:883f63f2765d2eea97565e7ddf5c1834:ungoogled-chromium/patches/chromium-138-nodejs-version-check.patch

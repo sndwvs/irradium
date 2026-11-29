@@ -280,6 +280,7 @@ build() {
       "google_api_key=\"$_google_api_key\""
       'use_clang_modules=false'
       'rust_crubit_root="//third_party/rust-toolchain/crubit/"'
+      'v8_use_metagen=false' # the cindex.py binding is missing in irradium llvm
     )
 
     if [[ -n ${_system_libs[icu]+set} ]]; then
