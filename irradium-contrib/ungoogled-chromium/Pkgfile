@@ -177,7 +177,8 @@ build() {
              third_party/rust-toolchain/bin \
              third_party/dawn/tools/golang/linux-arm64/bin \
              third_party/dawn/tools/golang/linux-riscv64/bin \
-             third_party/rust-toolchain/crubit/lib/third_party/
+             third_party/rust-toolchain/crubit/lib/third_party \
+             third_party/gperf/cipd/bin
 
     rm -rf third_party/node/linux/node-linux-x64/bin/*
     ln -s /usr/bin/node third_party/node/linux/node-linux-x64/bin/
