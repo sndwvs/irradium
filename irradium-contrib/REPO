@@ -152,6 +152,7 @@ d:wallet-engine
 d:libsoxr
 d:esbuild
 d:typescript-go
+d:typescript-bin
 f:6a5253cf3d06fb17d0ae2d2084edc1bf:accountsservice/.footprint
 f:495a2e8b5194205798107402335c6f34:accountsservice/.signature
 f:2807d652690f9351208598b5d2673d76:accountsservice/Pkgfile
@@ -860,3 +861,6 @@ f:2ca47b84b7665464269de1b9f2cb1a25:typescript-go/.footprint.aarch64
 f:62c0ac3deabfb16606f5a5c9e3deb886:typescript-go/.signature.aarch64
 f:57474fcac65753cef9f6f2dfa3fdb0e0:typescript-go/.footprint.riscv64
 f:240457a57484e0b311fa24b088c3e14b:typescript-go/.signature.riscv64
+f:150a35145201456794f6dc1527e6e649:typescript-bin/Pkgfile
+f:443ea072036f30aa51b5bded81e93479:typescript-bin/.footprint
+f:53776b0c3854efc2b13c682bb415a2d7:typescript-bin/.signature

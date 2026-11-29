@@ -1,0 +1,30 @@
+# Description: TypeScript is a superset of JavaScript that compiles to clean JavaScript output
+# URL: https://www.typescriptlang.org/
+# Maintainer: mara, mara at fail dot pp dot ua
+# Depends on: nodejs
+
+name=typescript-bin
+version=7.0.2
+release=1
+
+# node -p 'process.arch'
+case "$(uname -m)" in
+  aarch64) _node_platform="arm64" ;;
+  armhf|armv7) _node_platform="arm" ;;
+  riscv64) _node_platform="riscv64" ;;
+  x86_64) _node_platform="x64" ;;
+esac
+
+source=(https://github.com/microsoft/TypeScript/releases/download/v$version/typescript-linux-${_node_platform}.tgz)
+
+build() {
+  builddir="$SRC/package"
+  destdir="usr/share/node_modules/${name/-bin/}"
+
+  mkdir -p "$PKG"/$destdir
+  cp -R "$builddir"/* "$PKG"/$destdir/
+
+  mkdir -p "$PKG"/usr/bin
+  ln -s /$destdir/bin/tsc "$PKG"/usr/bin/tsc
+  ln -s /$destdir/bin/tsserver "$PKG"/usr/bin/tsserver
+}
