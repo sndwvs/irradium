@@ -153,7 +153,7 @@ f:a03a7a7a413ed993c8c6e55d3f38cb75:eudev/Pkgfile
 f:7b7c383e1dc86df51e915b80c8607453:eudev/eudev.kvm.vhost-net.qemu.recommended-perms.diff
 f:441c8f54e449ebb04236731ee6033784:rc/.footprint
 f:6b7c652bea42071121801f3c0e18245f:rc/.signature
-f:ac2d17598ebb0839afc6bc628e64745d:rc/Pkgfile
+f:9d4cc2a3582018f8ec236865d604a914:rc/Pkgfile
 f:d39452dd1bc4f0605584e435c6677723:rc/rc.patch
 f:59a9290d7808750d475cb0754c6ab19f:bash/.footprint
 f:be5b8a1e3dd2272113e854ed0f155c47:bash/profile
