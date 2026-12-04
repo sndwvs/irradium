@@ -165,7 +165,7 @@ f:8bd4cb2dbcf2a9edaf0c9da97d03a7b3:nodejs/.signature
 f:aa775a4c081c36abe1249e34be5685af:nodejs/Pkgfile
 f:f63c7f588bcc7afaf59e500464b7ccdb:wpa_supplicant/.footprint
 f:e45897f7b47de22904c6df6680120815:wpa_supplicant/.signature
-f:d113f1012047df35796910c1018f3864:wpa_supplicant/Pkgfile
+f:455c37b1dabfd5ed73e5ddb670f7e045:wpa_supplicant/Pkgfile
 f:94eda9e510358f6fc9e6033048cc05de:wpa_supplicant/README
 f:2aa6981013f5601bed7d100d98fbe02d:wpa_supplicant/irradium-wlan.patch
 f:a804f8c2828b929446a928d02be98018:wpa_supplicant/wlan
