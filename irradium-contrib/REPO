@@ -189,7 +189,7 @@ f:f932a174838a87a8b8db11b37c9eec87:chromium/patches/enable-widevine-arm64.patch
 f:8f6657577ad6609a22f2f7efe2fa237f:chromium/patches/increase-fortify-level.patch
 f:2acfad339649ffd410df9cfeaa31a79f:chromium/patches/use-oauth2-client-switches-as-default.patch
 f:820df1af7d7de5866fd0edb2acd7b812:chromium/patches/chromium-157-typescript.patch
-f:321dc5fa39dbaf8d8bc91d83c96a4abd:chromium/Pkgfile
+f:380b3f2a4fb6c08717fbbd63f11e7adc:chromium/Pkgfile
 f:11bd688b8299ebc1e42287a5b312d114:deadbeef/post-install
 f:05cf28c1983e02446cd3b16f94e9c135:deadbeef/.footprint
 f:6afa9cc4d4b3dbe424e513a5618a540e:deadbeef/.signature

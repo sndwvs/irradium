@@ -4,7 +4,7 @@
 # Depends on: gtk3 nss brotli alsa-lib xdg-utils cups libgcrypt ttf-liberation dbus pulseaudio pciutils libva libffi desktop-file-utils hicolor-icon-theme krb5 python3 gn go ninja clang lld gperf nodejs opus git rust rust-bindgen typescript esbuild
 
 name=chromium
-version=158.0.8127.88
+version=158.0.8127.107
 release=1
 # Check the CRUBIT_REVISION found in tools/rust/update_rust.py
 _crubit_rev=d757594f6f7ac27c0cf9c8ea63d9136f8e1f77ae
