@@ -167,7 +167,7 @@ f:8bd4cb2dbcf2a9edaf0c9da97d03a7b3:nodejs/.signature
 f:9a66bc6d725c367adf21514c3b7f8a45:nodejs/Pkgfile
 f:2c3e146c9a2cf9c49ce88e3dbcc086b1:nodejs/v8-maglev-ir-riscv.patch
 f:7a72891246fa6378b0dacf25140ea0ad:nodejs/hwy-broken-rvv.diff
-f:ef3f6ba00492909d3f3e5fd8f93d3dbb:nodejs/v8-riscv-float-branch.patch
+f:ef0777e1e6bbf0076998b0b190da9f4d:nodejs/v8-riscv-float-branch.patch
 f:4c988f1ddcd29e6d93cfa0a2214e15be:nodejs/wasm-simd-skip.patch
 f:5241c9956ac8b9ca768236199fe8c696:nodejs/v8-rvv-half-lmul.patch
 f:f63c7f588bcc7afaf59e500464b7ccdb:wpa_supplicant/.footprint
