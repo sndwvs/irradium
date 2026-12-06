@@ -1,0 +1,31 @@
+--- a/cmake/libyuv.cmake	2026-12-05 20:46:32.312000000 +0000
++++ b/cmake/libyuv.cmake	2026-12-05 20:46:11.580000000 +0000
+@@ -18,7 +18,7 @@ PRIVATE
+     include/libyuv/convert_from_argb.h
+     include/libyuv/cpu_id.h
+     include/libyuv/cpu_support.h
+-    include/libyuv/loongson_intrinsics.h
++#    include/libyuv/loongson_intrinsics.h
+     include/libyuv/mjpeg_decoder.h
+     include/libyuv/planar_functions.h
+     include/libyuv/rotate.h
+@@ -75,11 +75,14 @@ PRIVATE
+     source/video_common.cc
+ 
+     # LSX
+-    source/rotate_lasx.cc
+-    source/rotate_lsx.cc
+-    source/row_lasx.cc
+-    source/row_lsx.cc
+-    source/scale_lsx.cc
++#    source/rotate_lasx.cc
++#    source/rotate_lsx.cc
++    source/rotate_la.cc
++#    source/row_lasx.cc
++#    source/row_lsx.cc
++    source/row_la.cc
++#    source/scale_lsx.cc
++    source/scale_la.cc
+ 
+     # ARM neon
+     source/compare_neon.cc

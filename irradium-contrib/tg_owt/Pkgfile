@@ -4,37 +4,39 @@
 # Depends on: cmake ninja pipewire pulseaudio libjpeg-turbo libxcomposite openh264
 
 name=tg_owt
-version=20260828
+version=20261122
 release=1
-_commit=19d51d3c19632a63fdbe17c62f10332d978cb940
-_libsrtp_commit=ee1a77c9f9dc02c42bda9901038c500c5efe4cfa
-_libyuv_commit=04821d1e7d60845525e8db55c7bcd41ef5be9406
+_commit=a9aea5d1b0bb02a9646941906d671186e9b8bace
+_libsrtp_commit=6ff02afa8d2dc3f2e8896af391d137c1c66ff6fa
+_libyuv_commit=880aafb04485a7d0cc3cd2f5333dd6374921f316
 _libvpx_commit=82615ff0733cd4063838c352bc2e2ab225f37ade
 _abseil_commit=d7aaad83b488fd62bd51c81ecf16cd938532cc0a
 _crc32c_commit=2bbb3be42e20a0e6c0f7b39dc07dc863d9ffbc07
+_sframe_commit=6a37f061f4eda0c6594c91ecf99b5ff498c8c124
 source=(https://github.com/desktop-app/tg_owt/archive/${_commit}.tar.gz
         https://chromium.googlesource.com/webm/libvpx/+archive/${_libvpx_commit}.tar.gz
         https://chromium.googlesource.com/libyuv/libyuv/+archive/${_libyuv_commit}.tar.gz
         https://github.com/abseil/abseil-cpp/archive/${_abseil_commit}.tar.gz
         https://github.com/google/crc32c/archive/${_crc32c_commit}.tar.gz
         https://github.com/cisco/libsrtp/archive/${_libsrtp_commit}.tar.gz
+        https://github.com/cisco/sframe/archive/${_sframe_commit}.tar.gz
         0001-Replace-absl-template-nullability-annotations.patch
+        libyuv.cmake.patch
         gcc-16.patch)
 
 build() {
     cd $name-${_commit}
 
-    mkdir -pv libyuv libvpx
-    bsdtar xzf ../../../${_libyuv_commit}.tar.gz -C libyuv
-    bsdtar xzf ../../../${_libvpx_commit}.tar.gz -C libvpx
-    bsdtar xzf ../../../${_crc32c_commit}.tar.gz --strip-components 1 -C src/third_party/crc32c/src
-    bsdtar xzf ../../../${_abseil_commit}.tar.gz --strip-components 1 -C src/third_party/abseil-cpp
+    install -d src/third_party/{crc32c,sframe}/src src/third_party/{abseil-cpp,libsrtp,libyuv,libvpx}
+
+    bsdtar xzf ../../../${_libyuv_commit}.tar.gz -C src/third_party/libyuv
+    bsdtar xzf ../../../${_libvpx_commit}.tar.gz -C src/third_party/libvpx
+    bsdtar xzf ../../../${_crc32c_commit}.tar.gz --strip-components 1 -C src/third_party/crc32c/src/
+    bsdtar xzf ../../../${_abseil_commit}.tar.gz --strip-components 1 -C src/third_party/abseil-cpp/
     bsdtar xzf ../../../${_libsrtp_commit}.tar.gz --strip-components 1 -C src/third_party/libsrtp/
+    bsdtar xzf ../../../${_sframe_commit}.tar.gz --strip-components 1 -C src/third_party/sframe/src/
 
-    mv libyuv src/third_party/
-    mv libvpx src/third_party/
-
-    patch -Np1 -i $SRC/0001-Replace-absl-template-nullability-annotations.patch
+    patch -Np1 -i $SRC/libyuv.cmake.patch
     patch -Np1 -i $SRC/gcc-16.patch
 
     CXXFLAGS+=" -DLIBYUV_DISABLE_NEON"

@@ -544,11 +544,11 @@ f:f5ab33ea05c3c026384dd1bda255438c:rxvt-unicode/rxvt.tmux.patch
 f:52ea3ad1a4c24a7663a3c6ed8aa98095:rkdeveloptool/.footprint
 f:338efa5286ab44dd604cb39fdce56c74:rkdeveloptool/.signature
 f:b9575beb4eac90837a56e37d33c6885a:rkdeveloptool/Pkgfile
-f:992c40f3f5b2bdb9a3b788eef525e245:tg_owt/.footprint
-f:fdf81512754deaa687be55c4f6f8b227:tg_owt/.signature
-f:e3e19f6ef69a8e8a2cfcbff710546c04:tg_owt/Pkgfile
-f:275e5c9b3d8830514d65441a7c77386c:tg_owt/0001-Replace-absl-template-nullability-annotations.patch
+f:a0e3e4024cb7baded86d96ed11d4a087:tg_owt/.footprint
+f:2d9c3d527c3a0385755e00b7a79adfd5:tg_owt/.signature
+f:ea5438c8e483ff11ee8e429bd64fb071:tg_owt/Pkgfile
 f:527bdfa9d6ee565c99274cbe2ad12edb:tg_owt/gcc-16.patch
+f:e74869994b0b4629184076e095690fab:tg_owt/libyuv.cmake.patch
 f:672d52f4e522c3a5366b472f8b9bac34:hostapd/.footprint
 f:532af9dc58bfb887e923f87795cb3af8:hostapd/.signature
 f:9fc18c8eab771033b956b4a6c881beb4:hostapd/0001-hostapd-Add-the-missing-CONFIG_SAE-option-to-the-def.patch
