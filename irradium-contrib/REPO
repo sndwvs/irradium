@@ -545,7 +545,7 @@ f:52ea3ad1a4c24a7663a3c6ed8aa98095:rkdeveloptool/.footprint
 f:338efa5286ab44dd604cb39fdce56c74:rkdeveloptool/.signature
 f:b9575beb4eac90837a56e37d33c6885a:rkdeveloptool/Pkgfile
 f:a0e3e4024cb7baded86d96ed11d4a087:tg_owt/.footprint
-f:2d9c3d527c3a0385755e00b7a79adfd5:tg_owt/.signature
+f:577791f70b4d81e81e5a813946f4e1d8:tg_owt/.signature
 f:9afd41b6e452b2eb65c9a397286a9ac3:tg_owt/Pkgfile
 f:527bdfa9d6ee565c99274cbe2ad12edb:tg_owt/gcc-16.patch
 f:e74869994b0b4629184076e095690fab:tg_owt/libyuv.cmake.patch
