@@ -212,8 +212,8 @@ f:c45bb7754e1e93022297e6c8f9bbb3eb:firefox/.footprint.aarch64
 f:6885f05f79abccd1e1bc686179dbfd35:firefox/.signature.aarch64
 f:b96d17f7ff34f13b309c245c7a22ade0:firefox/.signature.riscv64
 f:32573331f4db028b2814b38c0c2a8417:firefox/Pkgfile
-f:bb0dda177e5b1d62a6b9ef2588b27611:freerdp/.footprint
-f:f89c6ef3537f8c77a2290c527312e317:freerdp/.signature
+f:3889f1159306a10cd729de5595bb2be7:freerdp/.footprint
+f:2e2966fabbbc0f915d266b5a7374a02a:freerdp/.signature
 f:d4f5814739e0d89bf3906a84fdd08d25:freerdp/Pkgfile
 f:b12bf9ffeeb516dc7dd0f3c50dd1f3bc:geany/.footprint
 f:52f0c3f34ea09772683334b565b146b8:geany/.signature
