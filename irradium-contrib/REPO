@@ -547,11 +547,11 @@ f:52ea3ad1a4c24a7663a3c6ed8aa98095:rkdeveloptool/.footprint
 f:338efa5286ab44dd604cb39fdce56c74:rkdeveloptool/.signature
 f:b9575beb4eac90837a56e37d33c6885a:rkdeveloptool/Pkgfile
 f:a0e3e4024cb7baded86d96ed11d4a087:tg_owt/.footprint
-f:65f7c1644fc78b0a1158d3f28c8bfb61:tg_owt/.signature
 f:7da25fad3e8e960432b53e020297e3d9:tg_owt/Pkgfile
 f:527bdfa9d6ee565c99274cbe2ad12edb:tg_owt/gcc-16.patch
 f:e74869994b0b4629184076e095690fab:tg_owt/libyuv.cmake.patch
 f:9c205314c535fa1699204b2d2481b5f2:tg_owt/fix-riscv64-platform_thread_types.patch
+f:65f7c1644fc78b0a1158d3f28c8bfb61:tg_owt/.signature
 f:672d52f4e522c3a5366b472f8b9bac34:hostapd/.footprint
 f:532af9dc58bfb887e923f87795cb3af8:hostapd/.signature
 f:9fc18c8eab771033b956b4a6c881beb4:hostapd/0001-hostapd-Add-the-missing-CONFIG_SAE-option-to-the-def.patch
@@ -860,8 +860,8 @@ f:a5a3107afaa2e2e721e6735d84cfd61b:esbuild/.signature.aarch64
 f:adcb3839228623244c11818da1744c0d:esbuild/.footprint.riscv64
 f:287778ba441f152d244bd8e0bb0bdd27:esbuild/.signature.riscv64
 f:b24d0a1f8068c359c6e89b6f21928b7c:typescript-go/Pkgfile
-f:2ca47b84b7665464269de1b9f2cb1a25:typescript-go/.footprint.aarch64
-f:62c0ac3deabfb16606f5a5c9e3deb886:typescript-go/.signature.aarch64
+f:5f34042aad6063efa95d6096da5ceaa9:typescript-go/.footprint.aarch64
+f:02155b6ca8411894bd645b053f841deb:typescript-go/.signature.aarch64
 f:57474fcac65753cef9f6f2dfa3fdb0e0:typescript-go/.footprint.riscv64
 f:240457a57484e0b311fa24b088c3e14b:typescript-go/.signature.riscv64
 f:e1ec897eaae184749f46b777723862d3:typescript/Pkgfile
