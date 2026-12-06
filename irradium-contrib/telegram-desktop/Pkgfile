@@ -1,37 +1,86 @@
 # Description: Official Telegram Desktop client
 # URL: https://desktop.telegram.org
 # Maintainer: mara, mara at fail dot pp dot ua
-# Depends on: minizip openal range-v3 tg_owt qt6-declarative qt6-imageformats qt6-svg qt6-wayland qt6-5compat rnnoise protobuf fmt graphviz mm-common boost libsigc++ ada opus tlottie wallet-engine
+# Depends on: minizip openal range-v3 tg_owt qt6-declarative qt6-imageformats qt6-svg qt6-wayland qt6-5compat rnnoise protobuf fmt graphviz mm-common boost libsigc++ ada opus
 
 name=telegram-desktop
 version=7.5.1
 release=1
-_commitid=c15d3f5a5de6e3ba5839822c451152e5e18bb700
+_td_commitid=d18edaa2992e9caf2968d44b5fb8bec52ebd1e66
+_patches_commit=cb0462cbe5e54f7db94d91a5986ecd32ce65943b
+_tlottie_commit=92df98dc209bc39b1e567ec74a8c86a0af5239de
+_wallet_engine_commit=e59e0d89d7ee90c388bf36e3334c5b276f396697
+_tinyasr_commit=e034289132667fa8e87dd8d474a4dc59d447b2dc
+_tinylid_commit=dc720ee2289ff0cbf5959a888294be1b928ac072
+_tmath_commit=07d318749f99f6fb876d94191fb816595eb32eb3
+_tmarkdown_commit=dd7cf4866be733acc1e22becc257143f4720c198
 source=(https://github.com/telegramdesktop/tdesktop/releases/download/v$version/tdesktop-$version-full.tar.gz
-        https://github.com/tdlib/td/archive/$_commitid.tar.gz)
+        https://github.com/tdlib/td/archive/${_td_commitid}.tar.gz
+        # Upstream combines all Rust dependencies into a single static archive
+        https://github.com/dkaraush/tlottie/archive/${_tlottie_commit}.tar.gz
+        https://github.com/i582/wallet-engine/archive/${_wallet_engine_commit}.tar.gz
+        https://github.com/desktop-app/patches/raw/${_patches_commit}/wallet-engine.patch
+        https://github.com/dkaraush/tinyasr/archive/${_tinyasr_commit}.tar.gz
+        https://github.com/dkaraush/tinylid/archive/${_tinylid_commit}.tar.gz
+        https://github.com/desktop-app/tmath/archive/${_tmath_commit}.tar.gz
+        https://github.com/desktop-app/tmarkdown/archive/${_tmarkdown_commit}.tar.gz
+        tdesktop-rust.Cargo.toml
+        tdesktop-rust.lib.rs)
 
 build() {
-  cd tdesktop-$version-full
+  ln -s tlottie-${_tlottie_commit} tlottie
+  ln -s wallet-engine-${_wallet_engine_commit} wallet-engine
+  ln -s tinyasr-${_tinyasr_commit} tinyasr
+  ln -s tinylid-${_tinylid_commit} tinylid
+  ln -s tmath-${_tmath_commit} tmath
+  ln -s tmarkdown-${_tmarkdown_commit} tmarkdown
+
+  patch -d wallet-engine -Np1 -i $SRC/wallet-engine.patch
+  cargo fetch --locked --manifest-path wallet-engine/bindgen/cpp/bindgen/Cargo.toml --target host-tuple
+
+  mkdir -p tdesktop_rust
+  install -Dm644 $SRC/tdesktop-rust.Cargo.toml tdesktop_rust/Cargo.toml
+  install -Dm644 $SRC/tdesktop-rust.lib.rs tdesktop_rust/lib.rs
 
   LDFLAGS="$LDFLAGS -Wl,-z,stack-size=1024768"
-  cmake -S $SRC/td-$_commitid -B $SRC/td-$_commitid/build \
+  cmake -S $SRC/td-${_td_commitid} -B $SRC/td-${_td_commitid}/build \
     -DCMAKE_BUILD_TYPE=None \
-    -DCMAKE_INSTALL_PREFIX="$SRC/td-$_commitid/install" \
+    -DCMAKE_INSTALL_PREFIX="$SRC/td-${_td_commitid}/install" \
     -Wno-dev \
     -DTD_E2E_ONLY=ON
-  cmake --build $SRC/td-$_commitid/build
-  cmake --install $SRC/td-$_commitid/build
+  cmake --build $SRC/td-${_td_commitid}/build
+  cmake --install $SRC/td-${_td_commitid}/build
 
   export CXXFLAGS+=" -fpermissive"
 
-  cmake -B build -G Ninja . \
+  # Build unified tdesktop_rust archive
+  cd tdesktop_rust
+  cargo fetch --target host-tuple
+  export CARGO_PROFILE_RELEASE_LTO=true
+  export CARGO_PROFILE_RELEASE_CODEGEN_UNITS=1
+  cargo build --frozen --release
+  install -Dm644 target/release/libtdesktop_rust.a -t install/lib/
+  install -Dm644 ../tlottie/include/tlottie.h -t install/include/tlottie/
+  install -Dm644 ../tinyasr/include/tinyasr.h -t install/include/tinyasr/
+  install -Dm644 ../tinylid/include/tinylid.h -t install/include/tinylid/
+  install -Dm644 ../tmath/include/tmath.h -t install/include/tmath/
+  cp -r ../tmath/replay/. install/include/tmath/
+  install -Dm644 ../tmarkdown/include/tmarkdown.h -t install/include/tmarkdown/
+  install -d install/include/wallet_engine
+  cargo run --frozen --manifest-path ../wallet-engine/bindgen/cpp/bindgen/Cargo.toml -- \
+    --library --out-dir install/include/wallet_engine \
+    target/release/libtdesktop_rust.so
+  cd ..
+
+  cmake -S tdesktop-$version-full -B build -G Ninja \
     -DCMAKE_INSTALL_PREFIX=/usr \
-    -Dtde2e_DIR="$SRC/td-$_commitid/install/lib/cmake/tde2e" \
+    -Dtde2e_DIR="$SRC/td-${_td_commitid}/install/lib/cmake/tde2e" \
+    -DCMAKE_PREFIX_PATH="$SRC/tdesktop_rust/install" \
     -DCMAKE_BUILD_TYPE=MinSizeRel \
     -DTDESKTOP_API_ID=28851236 \
     -DTDESKTOP_API_HASH=830f83e5afbad782af2704a120e4dcdf \
     -DDESKTOP_APP_DISABLE_CRASH_REPORTS=ON \
-    -DDESKTOP_APP_USE_PACKAGED=ON
+    -DDESKTOP_APP_USE_PACKAGED_FONTS=ON
 
   cmake --build build
   DESTDIR=$PKG cmake --install build
