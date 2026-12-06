@@ -163,7 +163,7 @@ f:e5fff55c15a6ad168b665fe4c6aae583:nodejs/.footprint
 f:6f35bea030879f18394b1de2c469f449:nodejs/unbundle-uv.patch
 f:69769637d6d897ab4fe5a6e06bade96a:nodejs/v8-disable-trap-handler-on-riscv-sv39.patch
 f:9b26f3788c4fcd64378d582f9e161a27:nodejs/v8-riscv-trap-handler.patch
-f:8bd4cb2dbcf2a9edaf0c9da97d03a7b3:nodejs/.signature
+f:2438f606baba2a3c8bff9e8f46c670de:nodejs/.signature
 f:9a66bc6d725c367adf21514c3b7f8a45:nodejs/Pkgfile
 f:2c3e146c9a2cf9c49ce88e3dbcc086b1:nodejs/v8-maglev-ir-riscv.patch
 f:7a72891246fa6378b0dacf25140ea0ad:nodejs/hwy-broken-rvv.diff
