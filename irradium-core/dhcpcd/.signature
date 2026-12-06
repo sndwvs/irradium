@@ -1,8 +1,8 @@
 untrusted comment: verify with /etc/ports/irradium-core.pub
-RWQAwxvZoACtGIaMOS6knQQdMgxH4BxOfG0vJd0syqNEz29Lgx8mgW5WA/Q68/qw5kgg47DnhuA2ejQ9AtaY6iI2MivI0x1OowM=
-SHA256 (Pkgfile) = 36d30c3cf35c77e679a82018654c13fdd3edefb838dc24b1688aaabeb0e17d7a
+RWQAwxvZoACtGHkGUs5yRvX7APFRsXkM5MbCmrkpY5fO4n6mO6ISyOioF8jc73YB2aEvHYDxHTp698+5Pdzv4S5X05p4ytLMIwg=
+SHA256 (Pkgfile) = 0a5306c50018e10a9ba79cc4eb5626232f6b818d2491c124934d3e9e500e8fa0
 SHA256 (.footprint) = 615dd57ef73d6ae1733b117746ca68d4a43e30ba6241a5a96c76a9665c26462e
-SHA256 (dhcpcd-10.5.2.tar.xz) = 3e476657fdb6eeb38b277da3a48d0ac0113ecce5858ebdcddff2b629faed52b4
+SHA256 (dhcpcd-10.5.3.tar.xz) = d6ed68a8ab4abe8759c5ec35545d2b3e4abbb9bf3c184d2c7a88eb4cac887fe1
 SHA256 (rc.dhcpcd) = f35d0748daa2e20aab01462684513bac6673e833459ba5ac1093ed814a3cae15
 SHA256 (dhcpcd.conf-Don-t-invoke-wpa_supplicant-by-default.patch) = 0540ae543495382f96a77bddb9320c0fedaad47743aa7a737f09d69107902722
 SHA256 (dhcpcd.conf-request_ntp_server_by_default.patch) = 26b8c8972ef267af76ae30bc8e76da017b4fa2e07116d3933a2a8f7d548b75fe
