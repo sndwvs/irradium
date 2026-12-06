@@ -20,7 +20,6 @@ source=(https://github.com/desktop-app/tg_owt/archive/${_commit}.tar.gz
         https://github.com/google/crc32c/archive/${_crc32c_commit}.tar.gz
         https://github.com/cisco/libsrtp/archive/${_libsrtp_commit}.tar.gz
         https://github.com/cisco/sframe/archive/${_sframe_commit}.tar.gz
-        0001-Replace-absl-template-nullability-annotations.patch
         libyuv.cmake.patch
         gcc-16.patch)
 
