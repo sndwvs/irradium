@@ -1,0 +1,11 @@
+--- a/src/rtc_base/platform_thread_types.cc	2026-12-06 05:57:25.328014102 +0000
++++ b/src/rtc_base/platform_thread_types.cc	2026-12-06 05:59:19.215814739 +0000
+@@ -16,7 +16,7 @@
+ #include <sys/prctl.h>
+ #include <sys/syscall.h>
+ 
+-#if !defined(WEBRTC_ARCH_ARM) && !defined(WEBRTC_ARCH_ARM64)
++#if !defined(WEBRTC_ARCH_ARM) && !defined(WEBRTC_ARCH_ARM64) && !defined(__riscv)
+ #include <asm/unistd_64.h>
+ #endif
+ #endif

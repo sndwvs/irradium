@@ -21,6 +21,7 @@ source=(https://github.com/desktop-app/tg_owt/archive/${_commit}.tar.gz
         https://github.com/cisco/libsrtp/archive/${_libsrtp_commit}.tar.gz
         https://github.com/cisco/sframe/archive/${_sframe_commit}.tar.gz
         libyuv.cmake.patch
+        fix-riscv64-platform_thread_types.patch
         gcc-16.patch)
 
 build() {
@@ -35,6 +36,7 @@ build() {
     bsdtar xzf ../../../${_libsrtp_commit}.tar.gz --strip-components 1 -C src/third_party/libsrtp/
     bsdtar xzf ../../../${_sframe_commit}.tar.gz --strip-components 1 -C src/third_party/sframe/src/
 
+    patch -Np1 -i $SRC/fix-riscv64-platform_thread_types.patch
     patch -Np1 -i $SRC/libyuv.cmake.patch
     patch -Np1 -i $SRC/gcc-16.patch
 
