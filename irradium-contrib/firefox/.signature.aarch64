@@ -1,8 +1,8 @@
 untrusted comment: verify with /etc/ports/irradium-contrib.pub
-RWTmT3d9kqan7kYJEPQJ6NwMOr1kFdx83Q+f8vSCcIbTleS8BoeDXHEod03OkS72kOZiDpSj0V93OWir/SbumFbXRktgirraGQA=
-SHA256 (Pkgfile) = f611f99b5ab2c765f041c1c618c2d1214b5764da0cf1e3a095ef1be730c69b8c
+RWTmT3d9kqan7gU/ViKU5hTMb4+9qM3SCxzg2udCdoyf6dAF/C1Og40sYNF2sEyxqo4yVwJzsD9zhChnln4S+cpf05CykRx84wc=
+SHA256 (Pkgfile) = eebcc65ea77dd6f72af0194bc0c004dcba7dbe7a1793c34357c7da68778f1af3
 SHA256 (.footprint.aarch64) = e46a27d76b07eece112186bdffb346dee20d6b30d2d64757acbc033333250b27
-SHA256 (firefox-160.0.source.tar.xz) = 2b23d2bf6716ea16b45c10aa5c275c78a1d7ff50ad53150809ab27424c58fd81
+SHA256 (firefox-161.0.source.tar.xz) = c649de11e4dc6266bc905ce4b33eb8672a1947c2e210ec53dce285cb86296a5a
 SHA256 (firefox.desktop) = a092fddc62bf5bff0c0f7891f59278463fa9b6ec24e9d811e49cd10b2282bdee
 SHA256 (fix-target-detection.patch) = 33199c6d64a2a775b4ede35aae84b95cef8476e8995a1d1b99eb65efb59008f4
 SHA256 (node-stdout-nonblocking-wrapper) = bb8c503015e49ed1b152225bdc56cf502cd831f35962d113dcbb9121967f3523
