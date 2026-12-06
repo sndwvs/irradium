@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/irradium-contrib.pub
-RWTmT3d9kqan7lXYzdo6Yh4X5pPR02o57XgJ7daSnHIrrqs1oP4uI7wV3debAkNnHbfpvnJ5bUAQvRdnFTwHHGHgUR5zhOBndA4=
-SHA256 (Pkgfile) = 342f98c7dab3ddd5c4b93f2caf647e1c246a9290bb9887414e48699806dbdafe
-SHA256 (.footprint.riscv64) = 3dc81a62534a4a1be64fd9288f93c6952c359806da351c4a249ef5656e59bab8
+RWTmT3d9kqan7oGP9FzbbwN1m5DtNoXJ8TVj+Cq9EkTUBvkxbrNDNhmxWvUd5EtCUa3RqpQFfgIrPyd6T6OMXUeGaVZzCLHO1gM=
+SHA256 (Pkgfile) = 8bff2af24b7dc7202730bbb03074b7eb741c92e1fce2541c2d2e2fbe56bfb2dd
+SHA256 (.footprint.riscv64) = 6ad6a5fc8663e6ae2b16d5c59681606702d61d49df047b3feded776b0d8c6072
 SHA256 (v7.0.2.tar.gz) = 8472f284b1465f5c4826a64c88853eccba667446f31a435ed1d0b28d373dbc0b
