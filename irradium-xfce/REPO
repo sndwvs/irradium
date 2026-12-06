@@ -97,8 +97,8 @@ f:7cca761f0e8316c24acde4000d8929a9:xfce4-screensaver/.footprint
 f:79410743bcabefae55696c47298eac03:xfce4-screensaver/.signature
 f:d653eb43fc465e7005ab46e409e46949:xfce4-screensaver/Pkgfile
 f:2c68bc2fe2c343bcbaa9be0db91c3b0d:xfce4-screensaver/clarify-desc-in-xfce-settings.patch
-f:ad95d3006c61a0c8dd3079d391071894:xfce4-screenshooter/.footprint
-f:7b4e85bc3ec8c010dd2ffe982d5d3dd0:xfce4-screenshooter/.signature
+f:70fef8f82d20d25b3e711961e1952210:xfce4-screenshooter/.footprint
+f:ba693d22abc38f20740171a0c1628fc7:xfce4-screenshooter/.signature
 f:861bd1ff32151a1bb65c25b4eac0b3dd:xfce4-screenshooter/Pkgfile
 f:64f7cf5170d1e94ac6d51c259dc85c9f:xfce4-session/README
 f:8df6ba54956111688839e483afaff5e0:xfce4-session/use-xfss-by-default-in-xfce.patch.gz
