@@ -171,7 +171,7 @@ f:ef0777e1e6bbf0076998b0b190da9f4d:nodejs/v8-riscv-float-branch.patch
 f:4c988f1ddcd29e6d93cfa0a2214e15be:nodejs/wasm-simd-skip.patch
 f:5241c9956ac8b9ca768236199fe8c696:nodejs/v8-rvv-half-lmul.patch
 f:f63c7f588bcc7afaf59e500464b7ccdb:wpa_supplicant/.footprint
-f:e45897f7b47de22904c6df6680120815:wpa_supplicant/.signature
+f:0bab8a255e840949d6e373e8b8e26c65:wpa_supplicant/.signature
 f:455c37b1dabfd5ed73e5ddb670f7e045:wpa_supplicant/Pkgfile
 f:94eda9e510358f6fc9e6033048cc05de:wpa_supplicant/README
 f:2aa6981013f5601bed7d100d98fbe02d:wpa_supplicant/irradium-wlan.patch
