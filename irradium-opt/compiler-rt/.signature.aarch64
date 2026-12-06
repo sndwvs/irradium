@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/irradium-opt.pub
-RWRxRnTWECCiCXy2a4/GQJegZRx55y+mQTsYLl6XAAI7UlK0UHVSkCYtOHHRTMFPJISj6KdrkBXZQFqJ12BXl0bH5gqdtRmWZQ8=
-SHA256 (Pkgfile) = ce9eeae79fea28040899c229547713f61a21d0e0e68c0443d1f7a9e042c41dfc
+RWRxRnTWECCiCeRWpJSY2KnkOAjtwhraFNl0I0v9E4NCbqX9Xm1/y1wUSOxnUHxE6dy/pckw9Vyv6r1qSDb/g+bgH7tLKDXN4w4=
+SHA256 (Pkgfile) = 24524f0f4337e2781942fec692d736a4f3f3844843ffc57328862ca3a710ca13
 SHA256 (.footprint.aarch64) = cf5088af73464f5725b6f558a583a3f9dcee658d02ca9427df525e6a7fcccb05
-SHA256 (llvm-project-23.1.6.src.tar.xz) = d3b86ab29cfb4445a6652e5c2642ccc75e04e38084dde3701d323320f35a31da
+SHA256 (llvm-project-23.1.7.src.tar.xz) = dad1251bcc0b96000c6dc68097b571b7de9794cb77c30c0adbd35d297de6923c
