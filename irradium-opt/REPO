@@ -82,9 +82,9 @@ f:8588e227a9e80787b8c4ed61b123a03a:lightdm-gtk-greeter/post-install
 f:2c6bf25a88ae1b977652ecca17c46bea:llvm/README
 f:7fc6870fe0887ee43a2f0b720e4cdd4f:llvm/install-prefix.patch
 f:3f7b9eb0e908aea5651a245135c248d4:llvm/.footprint.aarch64
-f:6eaf401b30c95e04ea28130e72e055a8:llvm/.footprint.riscv64
+f:3f7b9eb0e908aea5651a245135c248d4:llvm/.footprint.riscv64
 f:763f235d4b244be40e18ac337a00e970:llvm/.signature.aarch64
-f:9b3a520074683420b46148e0dc787d08:llvm/.signature.riscv64
+f:54bf4014cb4a7370fd6d7923e68c01e9:llvm/.signature.riscv64
 f:bef3db027347832c01227431669d84fd:llvm/Pkgfile
 f:97d2901b0c7929f1469fed61587d3c59:mc/.footprint
 f:b4841f1b6a92ca8dd65a602c6350250b:mc/.signature
