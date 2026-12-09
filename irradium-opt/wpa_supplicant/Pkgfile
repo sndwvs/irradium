@@ -4,7 +4,7 @@
 # Depends on: openssl readline libnl dbus
 
 name=wpa_supplicant
-version=2.12.1
+version=2.12.2
 release=1
 source=(https://w1.fi/releases/$name-$version.tar.gz
     wpa_supplicant wlan
