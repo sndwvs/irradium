@@ -159,12 +159,13 @@ f:6d0b36d8f2d4fe0757a445b0e930f5d2:liburcu/.signature
 f:1d3d17891ecf229005ea207971aa9b98:liburcu/Pkgfile
 f:ca77cfa89b8bc43698c0c4c56fccae6c:nodejs/v8-wasm-lazy-jump.patch
 f:40fccce34442f2a4f18f0aaca8f78565:nodejs/v8-rvv-lmul.patch
+f:a6f7d2a1876e916d2e4c5e4c355108e6:nodejs/nodejs-26.14.0-simdutf-use-system-header.patch
 f:e5fff55c15a6ad168b665fe4c6aae583:nodejs/.footprint
 f:6f35bea030879f18394b1de2c469f449:nodejs/unbundle-uv.patch
 f:69769637d6d897ab4fe5a6e06bade96a:nodejs/v8-disable-trap-handler-on-riscv-sv39.patch
 f:9b26f3788c4fcd64378d582f9e161a27:nodejs/v8-riscv-trap-handler.patch
 f:c858f8d4e89cb46e95af26dad7e5b64b:nodejs/.signature
-f:9a66bc6d725c367adf21514c3b7f8a45:nodejs/Pkgfile
+f:8f8e1dcc3926f1d4130455f10a838b54:nodejs/Pkgfile
 f:2c3e146c9a2cf9c49ce88e3dbcc086b1:nodejs/v8-maglev-ir-riscv.patch
 f:7a72891246fa6378b0dacf25140ea0ad:nodejs/hwy-broken-rvv.diff
 f:ef0777e1e6bbf0076998b0b190da9f4d:nodejs/v8-riscv-float-branch.patch
