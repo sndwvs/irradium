@@ -1,6 +1,6 @@
 untrusted comment: verify with /etc/ports/irradium-contrib.pub
-RWTmT3d9kqan7rspD4UXgpk+hypA86S1zwwfy0lqgMA9eAjZq3ZnLCkjjsCqgVsgqj/LZmMu7ucM0TenGxlWjMkAhCvL9CqbkQQ=
-SHA256 (Pkgfile) = ca25aae80b3f92b8f36cbd7d84a970755c393d8623fec7e80c5d3b12396ae87f
-SHA256 (.footprint.aarch64) = c9f44d0df7974d3f9bf9f2af168f45e909de1aafe994b9a53a59c5472fac1c9c
-SHA256 (go1.27.4.src.tar.gz) = 73cfb8571aec0c01177687db87163d46aa20e9779672772891aa17654d9a6099
-SHA256 (go1.27.4.linux-arm64.tar.gz) = 3392582988a273a87ab5043ee1b2c9c17a2c3c00580bf9326c47a2e0aaaeac92
+RWTmT3d9kqan7t1/p7Fs0pRR5n78zb/LNNGJYhjhAZIAM6jsKwIdC1ANaygxb7miR1hX/bKjykciHHl+/VcnWsoH4Y2Rqc4ABws=
+SHA256 (Pkgfile) = 2b8738afeca9f220a115b60b272122f35933b14b94dcaddc7efbee0bd8a2701c
+SHA256 (.footprint.aarch64) = 26ebb11e94e0a53187edf01dfabec71a662228ea09d59ecf57ab29400af380cc
+SHA256 (go1.27.5.src.tar.gz) = 72b8bac669666b1a72706f0703babf8936f316183afd4cdc479adb2a59b34779
+SHA256 (go1.27.5.linux-arm64.tar.gz) = 6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb
