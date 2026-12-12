@@ -591,8 +591,8 @@ f:7250d60841fc321027c9655d7624ec2b:librewolf/Pkgfile
 f:34bfc3b23f5c0b0fb44224fab1693e9f:librewolf/node-stdout-nonblocking-wrapper
 f:d41d8cd98f00b204e9800998ecf8427e:librewolf/.footprint.riscv64
 f:c3c66221e120b0125f828cfd8055e6b0:librewolf/librewolf.desktop
-f:77cf7e4fd5b4a4a80309f3f2fae862f0:libpagemaker/.footprint
-f:a4cb3399cc3409ec3da081d8d88befac:libpagemaker/.signature
+f:31328f5533d37d73bccdc905c7c2e7c3:libpagemaker/.footprint
+f:8241e104ed051e15ccff0d36875ed553:libpagemaker/.signature
 f:dacb94f99a52e9b5b4f05de8a6e4e2f0:libpagemaker/Pkgfile
 f:0a3d5cf46c67ca6b97a47d974455ba64:libstaroffice/.footprint
 f:06e089e0cf7b43fdfe3e3cf5d35a6afe:libstaroffice/.signature
