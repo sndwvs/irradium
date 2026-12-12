@@ -15,7 +15,6 @@ source=(https://nodejs.org/dist/v$version/node-v$version.tar.xz
   v8-disable-trap-handler-on-riscv-sv39.patch
   hwy-broken-rvv.diff
   v8-wasm-lazy-jump.patch
-  v8-riscv-float-branch.patch
   v8-rvv-lmul.patch
   v8-rvv-half-lmul.patch
   wasm-simd-skip.patch)
@@ -37,9 +36,6 @@ build() {
 
   # Disable Highway RVV code in dependent targets as well as Highway itself.
   patch -Np1 -i $SRC/hwy-broken-rvv.diff
-
-  # Fix inverted floating-point branches in V8's RISC-V backend.
-  patch -Np1 -i $SRC/v8-riscv-float-branch.patch
 
   # Avoid reserved RVV element-width/register-group combinations.
   patch -Np1 -d deps/v8 -i $SRC/v8-rvv-lmul.patch

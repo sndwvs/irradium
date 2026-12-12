@@ -165,10 +165,9 @@ f:6f35bea030879f18394b1de2c469f449:nodejs/unbundle-uv.patch
 f:69769637d6d897ab4fe5a6e06bade96a:nodejs/v8-disable-trap-handler-on-riscv-sv39.patch
 f:9b26f3788c4fcd64378d582f9e161a27:nodejs/v8-riscv-trap-handler.patch
 f:68d1f8b6c0e29663d9e77ad5a77045ce:nodejs/.signature
-f:8f8e1dcc3926f1d4130455f10a838b54:nodejs/Pkgfile
+f:09f5f8c6f5f3c627c57e671cd56ad4db:nodejs/Pkgfile
 f:2c3e146c9a2cf9c49ce88e3dbcc086b1:nodejs/v8-maglev-ir-riscv.patch
 f:7a72891246fa6378b0dacf25140ea0ad:nodejs/hwy-broken-rvv.diff
-f:ef0777e1e6bbf0076998b0b190da9f4d:nodejs/v8-riscv-float-branch.patch
 f:4c988f1ddcd29e6d93cfa0a2214e15be:nodejs/wasm-simd-skip.patch
 f:5241c9956ac8b9ca768236199fe8c696:nodejs/v8-rvv-half-lmul.patch
 f:f63c7f588bcc7afaf59e500464b7ccdb:wpa_supplicant/.footprint
