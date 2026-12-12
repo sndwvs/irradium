@@ -15,9 +15,9 @@ f:2dc51bc65b49c5012e662a2dd9c91e6b:mesa/patches/0009-mesa-25.2-aarch64-compile.p
 f:add55fada3a9b2de27dbc93d19af3f86:mesa/README.md
 f:2ab3401fd57184feb7dd3c95d0cc19a4:mesa/.footprint.aarch64
 f:3739c2fa0d9ac084ef767ac581b1053d:mesa/.signature.aarch64
-f:d8d274da5205f0365817f1115c2e8a14:mesa/.signature.riscv64
+f:bf6b9921216cdb9235770a93c75e6341:mesa/.signature.riscv64
 f:39a2dc90cfb153082365908c02e2a362:mesa/Pkgfile
-f:aaa5bfa0f4942e9adb371c67574fa79c:mesa/.footprint.riscv64
+f:114814777824a1cf11ce559a1a3ec07f:mesa/.footprint.riscv64
 f:04c140ab415bea77eacd8c62fc39960e:xorg-xf86-video-fbdev/.footprint
 f:2b55e5edd7f68e865c39720c44dca1c1:xorg-xf86-video-fbdev/.signature
 f:376712c2b0b9d9529ddd3520bb6b03c9:xorg-xf86-video-fbdev/Pkgfile
