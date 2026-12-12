@@ -229,8 +229,8 @@ f:a89245058732b01796d0ce1e2279fb00:go/.nostrip
 f:e99517bee9aa5aa3b754e871818334ed:go/Pkgfile
 f:e6a4989903d97435de05de8354fa60a1:go/.footprint.aarch64
 f:90897c374ed05ebb9e06e0dbf04b0ed0:go/.signature.aarch64
-f:d0144dc7938d551a1a1c4aa0d76753b2:go/.footprint.riscv64
-f:f349ad5983e7fb23c25069f568e30543:go/.signature.riscv64
+f:d1f0b1f9393cdfd5a9957c8b57698582:go/.footprint.riscv64
+f:c67eb7c8dac0714c9eb2da1b2664a829:go/.signature.riscv64
 f:10ca5085e0dfb78c27e12b84d010c9ae:gtest/.footprint
 f:32eb7c972f06f9cb5409a0e5094a69af:gtest/.signature
 f:b4540ed22130bd01c84e5fb52785c5fb:gtest/Pkgfile
