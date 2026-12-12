@@ -38,9 +38,9 @@ build() {
   patch -Np1 -i $SRC/wasm-simd-skip.patch
 
   # https://github.com/nodejs/build/issues/4099#issuecomment-7514251399
-  patch -d deps/v8/ -Np1 -i $SRC/5cbd9b7e4f96.patch
   patch -d deps/v8/ -Np1 -i $SRC/634bfd45341b.patch
   patch -d deps/v8/ -Np1 -i $SRC/cac8aa44a153.patch
+  patch -d deps/v8/ -Np1 -i $SRC/5cbd9b7e4f96.patch
 
   prt-get isinst brotli && PKGMK_NODEJS+=' --shared-brotli'
   prt-get isinst c-ares && PKGMK_NODEJS+=' --shared-cares'

@@ -165,7 +165,7 @@ f:69769637d6d897ab4fe5a6e06bade96a:nodejs/v8-disable-trap-handler-on-riscv-sv39.
 f:9b26f3788c4fcd64378d582f9e161a27:nodejs/v8-riscv-trap-handler.patch
 f:40fccce34442f2a4f18f0aaca8f78565:nodejs/634bfd45341b.patch
 f:68d1f8b6c0e29663d9e77ad5a77045ce:nodejs/.signature
-f:2d91f39e1f772e649acceddce4695756:nodejs/Pkgfile
+f:40a0e952436e5a2f11473d1f7ebe8632:nodejs/Pkgfile
 f:2c3e146c9a2cf9c49ce88e3dbcc086b1:nodejs/v8-maglev-ir-riscv.patch
 f:7a72891246fa6378b0dacf25140ea0ad:nodejs/hwy-broken-rvv.diff
 f:4c988f1ddcd29e6d93cfa0a2214e15be:nodejs/wasm-simd-skip.patch
