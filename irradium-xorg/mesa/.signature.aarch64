@@ -1,8 +1,8 @@
 untrusted comment: verify with /etc/ports/irradium-xorg.pub
-RWT3zJzzKRcegh3unbrJ0/6zW8O78jN2HfwD3ZPlTKiR0fctP3Z2giquOTITxA1jwLFIfi3HgUl4kYUtQTjs3qWgmcav9cn/MAA=
-SHA256 (Pkgfile) = 976c88004d5ead9ce0ca31cd08f1db70659dcbcc39a2f1abf63126755586aabb
-SHA256 (.footprint.aarch64) = e250d1ea5cada5136a0b5f9fac21fc206f7536b45f95fbe5456e0d9da1de900f
-SHA256 (mesa-26.3.1.tar.xz) = 4e4e438eac7b840a9383988cbb7c08dad8041da544b9319fc26d319fa7348961
+RWT3zJzzKRceggVo2QoKAxEJDi2ImtoktPG7LyinLpf6f8vF7mLOYttqtMUrprZrQdwPD8jFx4kiW0tnBeLvSyhhi7wRjTzZxgE=
+SHA256 (Pkgfile) = da1a997e1c511d472479d28c234d93c69c379639fa15a5614c86343f137afc2f
+SHA256 (.footprint.aarch64) = 8e9db41c4c3313c0e7ec62fb06bb9f6e286a44f146251728772b2b31ddd5ea6d
+SHA256 (mesa-26.3.2.tar.xz) = a517285df253e605b5f5cb3ed600c2b2d44540e32ce46aa118d244bec89b103d
 SHA256 (0002-mesa-23.3.0-rc4-panfrost-enable-gl3-by-default.patch) = dfbad2f4fd8445dd2b609ae29f5645536648b1faaa44ecc2ef200d3908b574d1
 SHA256 (0003-mesa-20.3.0-meson-radeon-arm-riscv-ppc.patch) = 8fcb646bb7901d333dbeb48ab2d06a291ab63fa8ee9673df296a20b8d293afa4
 SHA256 (0005-mesa-buildsystem-improvements.patch) = 5b7b3fa42ae4d7070b33084b4921f6086c46dc516eb92cc21f0c751c2e6cd6d5
