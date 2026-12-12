@@ -14,7 +14,10 @@ source=(https://nodejs.org/dist/v$version/node-v$version.tar.xz
   v8-maglev-ir-riscv.patch
   v8-disable-trap-handler-on-riscv-sv39.patch
   hwy-broken-rvv.diff
-  wasm-simd-skip.patch)
+  wasm-simd-skip.patch
+  5cbd9b7e4f96.patch
+  634bfd45341b.patch
+  cac8aa44a153.patch)
 
 build() {
   cd node-v$version
@@ -34,6 +37,11 @@ build() {
   # Let WPT discovery recognize unsupported Wasm SIMD as a skipped suite.
   patch -Np1 -i $SRC/wasm-simd-skip.patch
 
+  # https://github.com/nodejs/build/issues/4099#issuecomment-7514251399
+  patch -Np1 -i $SRC/5cbd9b7e4f96.patch
+  patch -Np1 -i $SRC/634bfd45341b.patch
+  patch -Np1 -i $SRC/cac8aa44a153.patch
+
   prt-get isinst brotli && PKGMK_NODEJS+=' --shared-brotli'
   prt-get isinst c-ares && PKGMK_NODEJS+=' --shared-cares'
   prt-get isinst icu && PKGMK_NODEJS+=' --with-intl=system-icu' || PKGMK_NODEJS+=' --with-intl=small-icu'
@@ -50,6 +58,8 @@ build() {
     -e "/'cflags':/s/-O3/-O2/g" \
     tools/v8_gypfiles/toolchain.gypi
 
+  CC="clang" \
+  CXX="clang++" \
   CFLAGS="$CFLAGS -g0 -ffat-lto-objects" \
   CXXFLAGS="$CFLAGS" \
   GYP_DEFINES="linux_use_gold_flags=0 linux_use_bundled_binutils=0 linux_use_bundled_gold=0" \
