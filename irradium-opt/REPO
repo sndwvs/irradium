@@ -165,11 +165,11 @@ f:69769637d6d897ab4fe5a6e06bade96a:nodejs/v8-disable-trap-handler-on-riscv-sv39.
 f:9b26f3788c4fcd64378d582f9e161a27:nodejs/v8-riscv-trap-handler.patch
 f:40fccce34442f2a4f18f0aaca8f78565:nodejs/634bfd45341b.patch
 f:68d1f8b6c0e29663d9e77ad5a77045ce:nodejs/.signature
-f:580cdcf56c63d17628af2b8dd94b65bf:nodejs/Pkgfile
+f:2d91f39e1f772e649acceddce4695756:nodejs/Pkgfile
 f:2c3e146c9a2cf9c49ce88e3dbcc086b1:nodejs/v8-maglev-ir-riscv.patch
 f:7a72891246fa6378b0dacf25140ea0ad:nodejs/hwy-broken-rvv.diff
 f:4c988f1ddcd29e6d93cfa0a2214e15be:nodejs/wasm-simd-skip.patch
-f:8ac849e41c3d21a0aa314da51a5b1202:nodejs/5cbd9b7e4f96.patch
+f:911c525299984747e29aaef79eef2d93:nodejs/5cbd9b7e4f96.patch
 f:f63c7f588bcc7afaf59e500464b7ccdb:wpa_supplicant/.footprint
 f:74b688b45587a93b8f7eea88b4a3870d:wpa_supplicant/.signature
 f:c39162e4a42a494acfd429a683b06b68:wpa_supplicant/Pkgfile
