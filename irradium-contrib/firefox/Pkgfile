@@ -5,11 +5,12 @@
 # Optional: apulse pulseaudio pipewire sndio sccache icu lld wayland xdg-desktop-portal-gtk
 
 name=firefox
-version=161.0.1
+version=162.0
 release=1
 source=(https://ftp.mozilla.org/pub/$name/releases/$version/source/$name-$version.source.tar.xz
   firefox.desktop
   fix-target-detection.patch
+  buffersurface.patch
   node-stdout-nonblocking-wrapper)
 
 build() {
