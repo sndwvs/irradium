@@ -1,21 +1,22 @@
-# Description: TypeScript is a superset of JavaScript that compiles to clean JavaScript output
+# Description: Typed JavaScript at Any Scale.
 # URL: https://www.typescriptlang.org/
-# Maintainer: mara, mara at fail dot pp dot ua
-# Depends on: nodejs
+# Maintainer: Tim Biermann, tbier at posteo dot de
+# Depends on: npm
 
 name=typescript
-version=6.0.3
+version=7.0.2
 release=1
-source=(https://github.com/microsoft/TypeScript/releases/download/v$version/typescript-$version.tgz)
+source=(https://registry.npmjs.org/$name/-/$name-$version.tgz)
 
 build() {
-  builddir="$SRC/package"
-  destdir="usr/share/node_modules/$name"
+  cp $PKGMK_SOURCE_DIR/$name-$version.tgz .
+  npm install -g --prefix "$PKG"/usr $SRC/$name-$version.tgz
 
-  mkdir -p "$PKG"/$destdir
-  cp -R "$builddir"/* "$PKG"/$destdir/
+  chown -R root:root $PKG
 
-  mkdir -p "$PKG"/usr/bin
-  ln -s /$destdir/bin/tsc "$PKG"/usr/bin/tsc
-  ln -s /$destdir/bin/tsserver "$PKG"/usr/bin/tsserver
+  find $PKG \(\
+    -iname "*README.md*" -o \
+    -iname "*AUTHORS.md*" -o \
+    -iname "*CHANGELOG.md*" -o \
+    -iname "*LICENSE*" \) -delete
 }

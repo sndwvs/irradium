@@ -864,6 +864,8 @@ f:5f34042aad6063efa95d6096da5ceaa9:typescript-go/.footprint.aarch64
 f:02155b6ca8411894bd645b053f841deb:typescript-go/.signature.aarch64
 f:5475f9f2cfb99b5ebb3247eb49e82ed3:typescript-go/.footprint.riscv64
 f:38e0ce08b478d69f719cbe15d31ebeb6:typescript-go/.signature.riscv64
-f:e1ec897eaae184749f46b777723862d3:typescript/Pkgfile
-f:399a41d82b90e9297b76de5f9a73fa4a:typescript/.footprint
-f:3a5a4c45f5393db06732f851c95e9ce5:typescript/.signature
+f:18e9a32fc3f3cb5fc44e41db87ec13e5:typescript/Pkgfile
+f:d41d8cd98f00b204e9800998ecf8427e:typescript/.footprint.aarch64
+f:9b2e6858024b06ae1503e2745d05f135:typescript/.footprint.riscv64
+f:d41d8cd98f00b204e9800998ecf8427e:typescript/.signature.aarch64
+f:9342fc0d6fe51e118f85ca16509f3bd5:typescript/.signature.riscv64
