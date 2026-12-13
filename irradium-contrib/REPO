@@ -209,7 +209,7 @@ f:34bfc3b23f5c0b0fb44224fab1693e9f:firefox/node-stdout-nonblocking-wrapper
 f:63298fc667a9ba67c138866359e4b99e:firefox/fix-target-detection.patch
 f:eb5e46465a88148b6cd781237e350b1d:firefox/.footprint.riscv64
 f:c45bb7754e1e93022297e6c8f9bbb3eb:firefox/.footprint.aarch64
-f:9c4d5686624b65f678cd4755186f477d:firefox/.signature.aarch64
+f:4e11fc6fb21537e4e2be52ad88330c0e:firefox/.signature.aarch64
 f:28aefe7aa69a8c6517a3375bfa256718:firefox/.signature.riscv64
 f:8cfd2972dfd5308e7931cd8069d5bdda:firefox/Pkgfile
 f:9e4edaa83f1ac1fe3f6d7faecd352111:firefox/buffersurface.patch
