@@ -15,6 +15,9 @@ source=(https://github.com/martinrotter/rssguard/archive/refs/tags/$version.tar.
         https://github.com/martinrotter/qtlinq/archive/${_qtlinq_commit}.tar.gz)
 
 build() {
+    export GOCACHE="${GOCACHE:-"$SRC/go-cache"}"
+    export GOTMPDIR="${GOTMPDIR:-"$SRC"}"
+    export GOMODCACHE="${GOMODCACHE:-"$SRC/go"}"
 
     mv $SRC/gumbo-parser/* $name-$version/src/librssguard/3rd-party/gumbo/
     mv $SRC/qt-publicsuffix-${_qt_publicsuffix_commit}/* $name-$version/src/librssguard/3rd-party/qt-publicsuffix/
