@@ -145,7 +145,7 @@ f:c51f2067699af541512233bbdd48dec4:dbus/rc.dbus
 f:f0aa4972124e2ffb57c410df82912687:dbus/.footprint
 f:51a52d31f257ce19b1a4f8bd71a7de68:dbus/fix-daemon-location.patch
 f:fc71bf2781d12af10fa813848009ce23:dbus/.signature
-f:f2d7ecc155a5f4e013303539b066d4e9:dbus/Pkgfile
+f:989045fc1dcac11a3558f674cdd4a020:dbus/Pkgfile
 f:32c26cdf1e3062bebc1e015a6bbfce12:dbus/dbus-1.12.x-allow_root_globally.diff
 f:ced1a4cd68fdf77a19fc55668489ead0:dbus/dbus-1.15.8-enable-elogind.patch
 f:a642cab960866ecd02c26016490fa2b9:hyphen/.footprint
