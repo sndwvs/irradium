@@ -85,7 +85,7 @@ f:3f7b9eb0e908aea5651a245135c248d4:llvm/.footprint.aarch64
 f:3f7b9eb0e908aea5651a245135c248d4:llvm/.footprint.riscv64
 f:763f235d4b244be40e18ac337a00e970:llvm/.signature.aarch64
 f:54bf4014cb4a7370fd6d7923e68c01e9:llvm/.signature.riscv64
-f:bef3db027347832c01227431669d84fd:llvm/Pkgfile
+f:7d2d7c69cf2464a6f10139040e935f58:llvm/Pkgfile
 f:97d2901b0c7929f1469fed61587d3c59:mc/.footprint
 f:b4841f1b6a92ca8dd65a602c6350250b:mc/.signature
 f:c2c78b2fadd98eba66ec14213a9631a2:mc/Pkgfile
