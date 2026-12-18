@@ -401,7 +401,7 @@ f:01b4c8973511a76b596f5d110c488ff3:slang/.signature
 f:5ee1ede2ebe321245a17d2d2d75b5711:slang/Pkgfile
 f:518f46cc3ae11cef509331181e234fc3:telegram-desktop/.footprint
 f:6c162ad0d2e460b22026c0c9a0f13113:telegram-desktop/.signature
-f:61a8e5248f9845288859ed13525162c5:telegram-desktop/Pkgfile
+f:20a61ee3ca11f0e431090fb3a0444088:telegram-desktop/Pkgfile
 f:6289391cc0229c771b1a1ec4d1e62448:telegram-desktop/tdesktop-rust.Cargo.toml
 f:8841d721e29ba8bdcfebde5c143b6dc3:telegram-desktop/tdesktop-rust.lib.rs
 f:1a69adadfeda9cc05e884091ec34143f:python3-etcd/Pkgfile
