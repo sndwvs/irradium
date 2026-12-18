@@ -7,7 +7,6 @@ name=telegram-desktop
 version=7.5.3
 release=1
 _td_commitid=d18edaa2992e9caf2968d44b5fb8bec52ebd1e66
-_patches_commit=cb0462cbe5e54f7db94d91a5986ecd32ce65943b
 _tlottie_commit=92df98dc209bc39b1e567ec74a8c86a0af5239de
 _wallet_engine_commit=e59e0d89d7ee90c388bf36e3334c5b276f396697
 _tinyasr_commit=e034289132667fa8e87dd8d474a4dc59d447b2dc
@@ -19,15 +18,15 @@ source=(https://github.com/telegramdesktop/tdesktop/releases/download/v$version/
         # Upstream combines all Rust dependencies into a single static archive
         https://github.com/dkaraush/tlottie/archive/${_tlottie_commit}.tar.gz
         https://github.com/i582/wallet-engine/archive/${_wallet_engine_commit}.tar.gz
-        https://github.com/desktop-app/patches/raw/${_patches_commit}/wallet-engine.patch
         https://github.com/dkaraush/tinyasr/archive/${_tinyasr_commit}.tar.gz
         https://github.com/dkaraush/tinylid/archive/${_tinylid_commit}.tar.gz
         https://github.com/desktop-app/tmath/archive/${_tmath_commit}.tar.gz
         https://github.com/desktop-app/tmarkdown/archive/${_tmarkdown_commit}.tar.gz
-        tdesktop-rust.Cargo.toml
         tdesktop-rust.lib.rs)
 
 build() {
+  local _patches="$SRC/tdesktop-$version-full/Telegram/ThirdParty/patches"
+
   ln -s tlottie-${_tlottie_commit} tlottie
   ln -s wallet-engine-${_wallet_engine_commit} wallet-engine
   ln -s tinyasr-${_tinyasr_commit} tinyasr
@@ -35,12 +34,12 @@ build() {
   ln -s tmath-${_tmath_commit} tmath
   ln -s tmarkdown-${_tmarkdown_commit} tmarkdown
 
-  patch -d wallet-engine -Np1 -i $SRC/wallet-engine.patch
+  patch -d wallet-engine -Np1 -i ${_patches}/wallet-engine.patch
   cargo fetch --locked --manifest-path wallet-engine/bindgen/cpp/bindgen/Cargo.toml --target host-tuple
 
   mkdir -p tdesktop_rust
-  install -Dm644 $SRC/tdesktop-rust.Cargo.toml tdesktop_rust/Cargo.toml
-  install -Dm644 $SRC/tdesktop-rust.lib.rs tdesktop_rust/lib.rs
+  install -Dm644 ${_patches}/tdesktop_rust/Cargo.{toml,lock} -t $SRC/tdesktop_rust/
+  install -Dm644 $SRC/tdesktop-rust.lib.rs tdesktop_rust/src/lib.rs
 
   LDFLAGS="$LDFLAGS -Wl,-z,stack-size=1024768"
   cmake -S $SRC/td-${_td_commitid} -B $SRC/td-${_td_commitid}/build \
@@ -58,7 +57,7 @@ build() {
   cargo fetch --target host-tuple
   export CARGO_PROFILE_RELEASE_LTO=true
   export CARGO_PROFILE_RELEASE_CODEGEN_UNITS=1
-  cargo build --frozen --release
+  cargo rustc --frozen --lib --release --crate-type staticlib,cdylib
   install -Dm644 target/release/libtdesktop_rust.a -t install/lib/
   install -Dm644 ../tlottie/include/tlottie.h -t install/include/tlottie/
   install -Dm644 ../tinyasr/include/tinyasr.h -t install/include/tinyasr/
