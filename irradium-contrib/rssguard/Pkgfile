@@ -4,15 +4,26 @@
 # Depends on: qt6-base qt6-tools qt6-declarative qt6-multimedia sqlite
 
 name=rssguard
-version=4.8.6
+version=5.3.1
 release=1
-source=(https://github.com/martinrotter/rssguard/archive/refs/tags/$version.tar.gz)
+_gumbo_parser=371345866a7a982195879be4fc1597fa647ad4d8
+_qt_publicsuffix_commit=1d31317281f39637de13ecbbbb1fb8a5fbb8c9e9
+_qtlinq_commit=4765863c1af4d9464630f1a4bdd1c957faf11f27
+source=(https://github.com/martinrotter/rssguard/archive/refs/tags/$version.tar.gz
+        https://codeberg.org/gumbo-parser/gumbo-parser/archive/${_gumbo_parser}.tar.gz
+        https://github.com/martinrotter/qt-publicsuffix/archive/${_qt_publicsuffix_commit}.tar.gz
+        https://github.com/martinrotter/qtlinq/archive/${_qtlinq_commit}.tar.gz)
 
 build() {
+
+    mv $SRC/gumbo-parser/* $name-$version/src/librssguard/3rd-party/gumbo/
+    mv $SRC/qt-publicsuffix-${_qt_publicsuffix_commit}/* $name-$version/src/librssguard/3rd-party/qt-publicsuffix/
+    mv $SRC/qtlinq-${_qtlinq_commit}/* $name-$version/src/librssguard/3rd-party/qtlinq/
+
     cmake -S $name-$version -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_BUILD_TYPE=Release \
-        -DNO_LITE=OFF \
+        -DWEB_ARTICLE_VIEWER_WEBENGINE=OFF \
         -DCMAKE_CXX_FLAGS="$CXXFLAGS" \
         -DCMAKE_C_FLAGS="$CFLAGS"
     cmake --build build
