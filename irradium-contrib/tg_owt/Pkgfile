@@ -4,9 +4,9 @@
 # Depends on: cmake ninja pipewire pulseaudio libjpeg-turbo libxcomposite openh264
 
 name=tg_owt
-version=20261122
+version=20261209
 release=1
-_commit=a9aea5d1b0bb02a9646941906d671186e9b8bace
+_commit=b0f60203a4348eb4062346a18276170a499f9234
 _libsrtp_commit=6ff02afa8d2dc3f2e8896af391d137c1c66ff6fa
 _libyuv_commit=880aafb04485a7d0cc3cd2f5333dd6374921f316
 _libvpx_commit=82615ff0733cd4063838c352bc2e2ab225f37ade
