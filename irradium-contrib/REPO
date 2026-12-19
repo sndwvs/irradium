@@ -661,8 +661,8 @@ f:596398b13e02b243078320ebde4743fb:shntool/debian_patches_no-cdquality-check.pat
 f:4265935ef1d684a4b49041278ffda7de:shntool/shntool-3.0.10-large-size.diff
 f:6f0d61ddbf8cbee5c0b51a99e987ddda:shntool/shntool-3.0.10-large-times.diff
 f:109b21c86952815e007295e9ae77c8f0:rssguard/Pkgfile
-f:ae070a58050461ce20b494080814f202:rssguard/.footprint
-f:ec01f009d5a3f6ddeed5d89b52e227ce:rssguard/.signature
+f:681ec977d00b1f1ee3065b576b2ffc8b:rssguard/.footprint
+f:b63ad977fa7ec4193a7b0417445d75c7:rssguard/.signature
 f:462750063c4dd2e6b18d0264fddf2b3d:libabw/.footprint
 f:528009612013e17c9b78a031d53ca43e:libabw/.signature
 f:8458e57d09cc1d2ac03521334cb2962c:libabw/Pkgfile
