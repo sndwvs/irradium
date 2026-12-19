@@ -183,7 +183,7 @@ f:e326336f4bc83a319d32de3fb30354a9:efibootmgr/.signature
 f:a2e9954fdf88c7872c7617f3a524cf26:efibootmgr/Pkgfile
 f:0fac9b02d2ab26cfd0c61670f2758641:php-zip/.footprint
 f:bd3351c30d21a91b11fda6646c823baa:php-zip/Pkgfile
-f:8d0e7c556ab85575a76096939eae7442:php-zip/.signature
+f:5a1adf928ad0eccacde386bd23937988:php-zip/.signature
 f:2616e44a7b8a04ce7947efdc031dd6fb:qt5/35d566724c48180c9a372c2ed50a253871a51574.patch
 f:bfc114bfc210c5b5996941f7e186f8b3:qt5/qt5-cflags.patch
 f:67165bacd3231b57d7b7db1e6bcb7d89:qt5/qt5-logo.png
