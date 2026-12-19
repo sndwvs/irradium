@@ -400,7 +400,7 @@ f:6b10d81e43c890e377dfadfe72dbfa3a:slang/.footprint
 f:01b4c8973511a76b596f5d110c488ff3:slang/.signature
 f:5ee1ede2ebe321245a17d2d2d75b5711:slang/Pkgfile
 f:518f46cc3ae11cef509331181e234fc3:telegram-desktop/.footprint
-f:6c162ad0d2e460b22026c0c9a0f13113:telegram-desktop/.signature
+f:b9871ed769c684d3dca2c0e07808de53:telegram-desktop/.signature
 f:df3a3edd696e1702dbe3ca3e3a9b919b:telegram-desktop/Pkgfile
 f:8841d721e29ba8bdcfebde5c143b6dc3:telegram-desktop/tdesktop-rust.lib.rs
 f:1a69adadfeda9cc05e884091ec34143f:python3-etcd/Pkgfile
