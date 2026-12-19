@@ -1,8 +1,8 @@
 untrusted comment: verify with /etc/ports/irradium-opt.pub
-RWRxRnTWECCiCZIcfC1Cf/SB+Ff5eWh6OoX1HEmASPIHvgVLYStGyh4pi8FHk5tizwVJD1LrnXWdcov39ZauCDUxHYk4epVL+wk=
-SHA256 (Pkgfile) = c455ed09a2e4335813dff551d32dc2a70935a3ccf656bfb81ee4aa6ec60319dc
+RWRxRnTWECCiCSG/aAVJrk4hBGjv3dXn97Cvt2uMdXD0y24FbzST63hf03OlkgdTUD7uAwG1CJE3KRayMEv0RbpY0UNx4FXbvQg=
+SHA256 (Pkgfile) = e2828b4bbba8b72f7b171a646c1faebce5da07646abf7d2fa89c5d98ffcb0f76
 SHA256 (.footprint) = 38092bfccda371207b6ccf393bfc5157de94bdebcf1014aacb40e3869015ec0a
-SHA256 (node-v26.15.0.tar.xz) = b41e7fba2d7ecb25d3a6155bb6a4308023ac1df783e05ae078d3e24340235f4b
+SHA256 (node-v26.15.1.tar.xz) = d8c56403ffefb6540335541eb03261a3bb107ada6f4f5798b39890f35556e1f7
 SHA256 (unbundle-uv.patch) = e279aedb1e12776df8b0976af884a88e59fa0654d3de4c178451d75241329fe9
 SHA256 (nodejs-26.14.0-simdutf-use-system-header.patch) = bc634f7f59fb6248804502a1c46f5e850c407071bf9af941038c5a728e4dab2d
 SHA256 (v8-riscv-trap-handler.patch) = 877970eff2f3aa479a04243eb32c4f9e341d8008ca1f8bad33a8a44684c4a9ec
