@@ -600,9 +600,9 @@ f:0a3d5cf46c67ca6b97a47d974455ba64:libstaroffice/.footprint
 f:06e089e0cf7b43fdfe3e3cf5d35a6afe:libstaroffice/.signature
 f:4e6d818ab36ed6e4461397a92f420cfb:libstaroffice/Pkgfile
 f:ac378fbcbb37eb1067a366a23c3a8bb2:libstaroffice/libstaroffice-bundled-soname.patch.0
-f:908a6ee3fcf2a19e7c91feb675f22a31:libzmf/.footprint
+f:68aa230beeaec279e328c6cce0063627:libzmf/.footprint
 f:c081dd0c32fbd96ce314ba62567d5053:libzmf/Pkgfile
-f:bf3744bcdeee5b7b73392c0b468ade1e:libzmf/.signature
+f:f83f77d3a17ac73804254a2c66d0ec4b:libzmf/.signature
 f:c7c80f0ba4c4fa7c25365a2379100ae9:redland/Pkgfile
 f:d13fe4d993ecc3bccb9b9fbcf0142933:redland/libtool.patch
 f:2aef15a3be345ec0a1a7592e270d7619:redland/redland-bundled-soname.patch.1
