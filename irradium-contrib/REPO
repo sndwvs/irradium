@@ -177,7 +177,6 @@ f:eaccde81e6ff3045858a7d18af7e091e:chromium/patches/0002-Fix-distcc.patch
 f:883f63f2765d2eea97565e7ddf5c1834:chromium/patches/chromium-138-nodejs-version-check.patch
 f:065415c9d8e19b349682608e88bcb852:chromium/patches/chromium-145-fix-SYS_SECCOMP.patch
 f:952d2907f3cd468cfe6a9e78ecd3db4d:chromium/patches/chromium-147-rust-1.95-bytemuck.patch
-f:863db9bc78aa22ab67f2e1a1259074b8:chromium/patches/chromium-147-simdutf-8.0-base-char.patch
 f:6486e28f2ad3c49c7995345ec5eec437:chromium/patches/chromium-150-revert-avx-flag-change.patch
 f:dc009de2ccee596e439cf4179830c2d8:chromium/patches/chromium-152-unbundle-minizip-undo-unicode.patch
 f:237af449d5bfb29c89c720c22a8ce0d4:chromium/patches/chromium-152-unbundle-opus-devtools.patch
@@ -191,7 +190,8 @@ f:f932a174838a87a8b8db11b37c9eec87:chromium/patches/enable-widevine-arm64.patch
 f:8f6657577ad6609a22f2f7efe2fa237f:chromium/patches/increase-fortify-level.patch
 f:2acfad339649ffd410df9cfeaa31a79f:chromium/patches/use-oauth2-client-switches-as-default.patch
 f:820df1af7d7de5866fd0edb2acd7b812:chromium/patches/chromium-157-typescript.patch
-f:31f09f018981c69082ad16a63b0f776b:chromium/Pkgfile
+f:ee9900726b0b49ff60b92aee6228038d:chromium/patches/chromium-159-libdrm-includes.patch
+f:e050e08fdecdf0cae66bed5c2fbe75c5:chromium/Pkgfile
 f:11bd688b8299ebc1e42287a5b312d114:deadbeef/post-install
 f:05cf28c1983e02446cd3b16f94e9c135:deadbeef/.footprint
 f:6afa9cc4d4b3dbe424e513a5618a540e:deadbeef/.signature
