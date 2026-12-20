@@ -8,7 +8,7 @@ name=chromium
 version=159.0.8154.112
 release=1
 # Check the CRUBIT_REVISION found in tools/rust/update_rust.py
-_crubit_rev=d757594f6f7ac27c0cf9c8ea63d9136f8e1f77ae
+_crubit_rev=180b48532a891bb9aa91b1562f70f747d4f23beb
 source=(https://commondatastorage.googleapis.com/chromium-browser-official/$name-$version.tar.xz
         https://github.com/google/crubit/archive/${_crubit_rev}.tar.gz
         chromium.default chromium.sh
@@ -124,26 +124,31 @@ build() {
       third_party/blink/renderer/core/xml/parser/xml_document_parser.cc \
       third_party/libxml/chromium/*.cc
 
-	# apply all patches in the source array
-	local src
-	for src in "${source[@]}"; do
-		src="${src%%::*}"
-		src="${src##*/}"
-		src="${src%.zst}"
-		[[ $src = *.patch ]] || continue
-		echo "==> Applying patch $src..."
-		patch -Np1 -i "$SRC/$src"
-	done
+    # apply all patches in the source array
+        local src
+        for src in "${source[@]}"; do
+            src="${src%%::*}"
+            src="${src##*/}"
+            src="${src%.zst}"
+            [[ $src = *.patch ]] || continue
+            echo "==> Applying patch $src..."
+            patch -Np1 -i "$SRC/$src"
+    done
 
     # The unbundled brotli doesn't provide brotli:headers
     sed -i '/brotli:headers/ d' third_party/pdfium/core/fxcodec/BUILD.gn
 
+    # Caspian gets the system zstd headers through its :decompress dependency.
+    # https://chromium-review.googlesource.com/c/chromium/src/+/8809914
+    sed -i '/^    "\/\/third_party\/zstd:headers",$/d' \
+        tools/binary_size/libsupersize/viewer/caspian/BUILD.gn
+
+    local _goarch="$(go env GOARCH)"
     # Link to system tools required by the build
     mkdir -p third_party/node/linux/node-linux-x64/bin \
              third_party/jdk/current/bin \
              third_party/rust-toolchain/bin \
-             third_party/dawn/tools/golang/linux-arm64/bin \
-             third_party/dawn/tools/golang/linux-riscv64/bin \
+             third_party/dawn/tools/golang/linux-${_goarch}/bin \
              third_party/rust-toolchain/crubit/lib/third_party \
              third_party/gperf/cipd/bin
 
@@ -154,16 +159,14 @@ build() {
     if (( !_manual_clone )); then
         rm -rf third_party/rust-toolchain/bin/*
         ln -s /usr/bin/rustc third_party/rust-toolchain/bin/
-        rm -rf third_party/dawn/tools/golang/linux-arm64/bin/*
-        ln -s /usr/bin/go third_party/dawn/tools/golang/linux-arm64/bin/
-        rm -rf third_party/dawn/tools/golang/linux-riscv64/bin/*
-        ln -s /usr/bin/go third_party/dawn/tools/golang/linux-riscv64/bin/
+        rm -rf third_party/dawn/tools/golang/linux-${_goarch}/bin/*
+        ln -s /usr/bin/go third_party/dawn/tools/golang/linux-${_goarch}/bin/
         ln -s "$SRC/crubit-${_crubit_rev}" third_party/rust-toolchain/crubit/lib/third_party/crubit
     fi
 
-    # remove x86_64 binary and use our own
-    rm -f third_party/gperf/cipd/bin/gperf
-    ln -s /usr/bin/gperf third_party/gperf/cipd/bin/
+    # replace precompiled upstream binaries with our own
+    ln -sf /usr/bin/gperf third_party/gperf/cipd/bin/
+    ln -sf /usr/bin/gn buildtools/linux64/
 
     rm -rf third_party/devtools-frontend/src/node_modules/esbuild/
     ln -s /usr/lib/node_modules/esbuild/ third_party/devtools-frontend/src/node_modules/esbuild
@@ -175,6 +178,11 @@ build() {
 
         # To link to rust libraries we need to compile with prebuilt clang
         ./tools/clang/scripts/update.py
+    elif [[ $(clang -dumpversion) == 23.* ]]; then
+        # Clang 23 requires the earlier AllocToken pointer-split mode.
+        # https://github.com/llvm/llvm-project/pull/228492
+        sed -i 's/-falloc-token-mode=typefunchashpointersplit/-falloc-token-mode=typehashpointersplit/' \
+        build/config/sanitizers/BUILD.gn
     fi
 
     # Remove bundled libraries for which we will use the system copies; this
