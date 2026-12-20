@@ -153,6 +153,8 @@ d:libsoxr
 d:esbuild
 d:typescript-go
 d:typescript
+d:wlroots
+d:seatd
 f:6a5253cf3d06fb17d0ae2d2084edc1bf:accountsservice/.footprint
 f:495a2e8b5194205798107402335c6f34:accountsservice/.signature
 f:2807d652690f9351208598b5d2673d76:accountsservice/Pkgfile
@@ -871,3 +873,11 @@ f:ce7a8f5910cda0a054a499666d5760fb:typescript/.footprint.aarch64
 f:2a24b8238bd96f708cd364656ee07c1e:typescript/.footprint.riscv64
 f:399ebba5882c0923068424355ad3b345:typescript/.signature.aarch64
 f:281315bfd50a034093d99d07ac149996:typescript/.signature.riscv64
+f:8da811e3a0b724eecaddce78fa17f393:wlroots/.footprint
+f:ce649142575e08d10accf0d4b319d4d6:wlroots/.signature
+f:b15ce302f13c8366e96e0b0161d11f05:wlroots/34faf7a8f48513729856b505324b9dcefc5247c9.patch
+f:0338cfd3b03b4696066f98b421556c6c:wlroots/Pkgfile
+f:09159107ee92335a4824656f8dde7d45:seatd/.footprint
+f:8bd8c7c0bb424d554ad26a06961f0d2f:seatd/seatd.service
+f:4c27721dc86e1adcc2beff7fac7d4aa2:seatd/.signature
+f:864590834a03e2196510edcd432cd98a:seatd/Pkgfile
