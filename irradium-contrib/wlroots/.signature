@@ -1,6 +1,6 @@
-untrusted comment: verify with /etc/ports/contrib.pub
-RWSagIOpLGJF3xaxAk1lVjWkoZOpdpwt5oyqfy+m5ATRwSbFEJgSqQBQbL9BpsRnBpYew9wnj8WGKU+d+93M8dKUY+xCw5Q6twg=
-SHA256 (Pkgfile) = 6606d464c74355546da384207fead4d063b189a8ca6d428a6245b255509c0126
-SHA256 (.footprint) = 74f41716de8e029c891d29850b568c84c802db794363fc0a368313056a30d81d
+untrusted comment: verify with /etc/ports/irradium-contrib.pub
+RWTmT3d9kqan7i5apaRrHvVtYqkfCIdoyzRtZNLhESfJSdhU3wd5wJ5y9ACuqm4VDZzZXYMohUedwrioTLialBl20Se4yHSmHQ4=
+SHA256 (Pkgfile) = 428baa2fb12ac6ae59418584936c8fe8bc58996c63d7b0060eb71bdc7e92d672
+SHA256 (.footprint) = 9f1f4030116b78059907d137ae1107c303b528c827618e965b1bedcf29952ae4
 SHA256 (wlroots-0.20.3.tar.bz2) = 86194f3360217e1aa65b48422f236d54659d5c1725e4354d64c100da4840be1e
 SHA256 (34faf7a8f48513729856b505324b9dcefc5247c9.patch) = 2593618feeabf2471130cc58d4951c30d8c6251733407d4be25dadb21cd208c4

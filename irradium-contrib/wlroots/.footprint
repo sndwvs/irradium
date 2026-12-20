@@ -11,6 +11,7 @@ drwxr-xr-x	root/root	usr/include/wlroots-0.20/wlr/backend/
 -rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/backend/multi.h
 -rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/backend/session.h
 -rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/backend/wayland.h
+-rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/backend/x11.h
 -rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/config.h
 drwxr-xr-x	root/root	usr/include/wlroots-0.20/wlr/interfaces/
 -rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/interfaces/wlr_buffer.h
@@ -34,6 +35,7 @@ drwxr-xr-x	root/root	usr/include/wlroots-0.20/wlr/render/
 -rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/render/pass.h
 -rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/render/pixman.h
 -rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/render/swapchain.h
+-rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/render/vulkan.h
 -rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/render/wlr_renderer.h
 -rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/render/wlr_texture.h
 drwxr-xr-x	root/root	usr/include/wlroots-0.20/wlr/types/
@@ -124,6 +126,7 @@ drwxr-xr-x	root/root	usr/include/wlroots-0.20/wlr/util/
 -rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/util/transform.h
 -rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/version.h
 -rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/xcursor.h
+-rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/xwayland.h
 drwxr-xr-x	root/root	usr/include/wlroots-0.20/wlr/xwayland/
 -rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/xwayland/server.h
 -rw-r--r--	root/root	usr/include/wlroots-0.20/wlr/xwayland/shell.h
