@@ -438,7 +438,7 @@ f:24ea2b2ae799520979daa5a8a80e9514:ungoogled-chromium/patches/compiler-rt-adjust
 f:f932a174838a87a8b8db11b37c9eec87:ungoogled-chromium/patches/enable-widevine-arm64.patch
 f:8f6657577ad6609a22f2f7efe2fa237f:ungoogled-chromium/patches/increase-fortify-level.patch
 f:2acfad339649ffd410df9cfeaa31a79f:ungoogled-chromium/patches/use-oauth2-client-switches-as-default.patch
-f:bf786f7b2b83d07cb283a6ade6aeb26e:ungoogled-chromium/Pkgfile
+f:9ed19f12ac4e6da1a156954fd4ae3cdb:ungoogled-chromium/Pkgfile
 f:5d2f2f489d194e906fa02ac0fdc4cdd1:urxvt-perls/Pkgfile
 f:4c7887b4b73686312a4b40673bc47ce1:urxvt-perls/.footprint
 f:0cb29db19dda2ae4817b0380de127c8b:urxvt-perls/.signature

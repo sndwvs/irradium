@@ -7,7 +7,7 @@ name=ungoogled-chromium
 version=159.0.8154.112
 release=1
 # Check the CRUBIT_REVISION found in tools/rust/update_rust.py
-_crubit_rev=180b48532a891bb9aa91b1562f70f747d4f23beb
+_crubit_rev=6cdbd6b427cbaf539e32c84d8df42a4830981304
 _uc_version=$version-1
 source=(https://commondatastorage.googleapis.com/chromium-browser-official/${name#*-}-$version.tar.xz
         https://github.com/google/crubit/archive/${_crubit_rev}.tar.gz
