@@ -4,7 +4,7 @@
 # Depends on: gtk3 nss brotli alsa-lib xdg-utils cups libgcrypt ttf-liberation dbus pulseaudio pciutils libva libffi desktop-file-utils hicolor-icon-theme krb5 python3 gn go ninja clang lld gperf nodejs opus git rust rust-bindgen typescript esbuild
 
 name=ungoogled-chromium
-version=158.0.8127.107
+version=158.0.8127.112
 release=1
 # Check the CRUBIT_REVISION found in tools/rust/update_rust.py
 _crubit_rev=d757594f6f7ac27c0cf9c8ea63d9136f8e1f77ae
@@ -14,24 +14,48 @@ source=(https://commondatastorage.googleapis.com/chromium-browser-official/${nam
         https://github.com/ungoogled-software/$name/archive/$_uc_version.tar.gz
         chromium.default chromium.sh
         patches/chromium-138-nodejs-version-check.patch
-        patches/chromium-145-fix-SYS_SECCOMP.patch
         patches/chromium-147-rust-1.95-bytemuck.patch
-        patches/chromium-147-simdutf-8.0-base-char.patch
-        patches/chromium-150-revert-avx-flag-change.patch
         patches/chromium-152-unbundle-minizip-undo-unicode.patch
         patches/chromium-152-unbundle-opus-devtools.patch
-        patches/chromium-153-hermetic-python.patch
-        patches/chromium-153-iamf-tools-unbundled-opus.patch
         patches/chromium-155-use-system-esbuild.patch
         patches/chromium-158-isolatedDeclarations.patch
-        patches/chromium-157-typescript.patch
         patches/chromium-158-revert-gn-check-includes.patch
-        patches/compiler-rt-adjust-paths.patch
-        patches/increase-fortify-level.patch
+        patches/chromium-159-libdrm-includes.patch
         patches/enable-widevine-arm64.patch
-        patches/use-oauth2-client-switches-as-default.patch
         patches/0001-Run-blink-bindings-generation-single-threaded.patch
         patches/0002-Fix-distcc.patch
+
+        # https://crbug.com/456218403
+        patches/chromium-145-fix-SYS_SECCOMP.patch
+
+        # Fix issue about missing AVX functions
+        # Credit: https://github.com/ungoogled-software/ungoogled-chromium/pull/3837
+        patches/chromium-150-revert-avx-flag-change.patch
+
+        # Use system python3 instead of the hermetic cpython3 interpreter
+        # https://github.com/ungoogled-software/ungoogled-chromium/pull/3946
+        patches/chromium-153-hermetic-python.patch
+
+        # third_party/iamf_tools includes vendored Opus via relative "include/opus.h"
+        # paths that only resolve against a real bundled Opus checkout; fix them up
+        # for the unbundled system Opus build
+        patches/chromium-153-iamf-tools-unbundled-opus.patch
+
+        # Work around TypeScript becoming a build dependency: disable tsgo for the
+        # WebUI and point devtools at the system tsc binary
+        # https://github.com/ungoogled-software/ungoogled-chromium/pull/3966
+        patches/chromium-157-typescript.patch
+
+        # Allow libclang_rt.builtins from compiler-rt >= 16 to be used
+        patches/compiler-rt-adjust-paths.patch
+
+        # Increase _FORTIFY_SOURCE level to match Arch's default flags
+        patches/increase-fortify-level.patch
+
+        # Use the --oauth2-client-id= and --oauth2-client-secret= switches for
+        # setting GOOGLE_DEFAULT_CLIENT_ID and GOOGLE_DEFAULT_CLIENT_SECRET at
+        # runtime -- this allows signing into Chromium without baked-in values
+        patches/use-oauth2-client-switches-as-default.patch
 )
 
 build() {
@@ -89,8 +113,6 @@ build() {
       tools/generate_shim_headers/generate_shim_headers.py
 
     # Arch Linux ARM fixes
-    patch -Np1 -i $SRC/0001-Run-blink-bindings-generation-single-threaded.patch
-    patch -Np1 -i $SRC/0002-Fix-distcc.patch
     export ALARM_NINJA_JOBS="16"
     export MAKEFLAGS="-j16"
     rm buildtools/linux64/gn
@@ -102,60 +124,16 @@ build() {
       third_party/blink/renderer/core/xml/parser/xml_document_parser.cc \
       third_party/libxml/chromium/*.cc
 
-    # Use the --oauth2-client-id= and --oauth2-client-secret= switches for
-    # setting GOOGLE_DEFAULT_CLIENT_ID and GOOGLE_DEFAULT_CLIENT_SECRET at
-    # runtime -- this allows signing into Chromium without baked-in values
-    patch -Np1 -i $SRC/use-oauth2-client-switches-as-default.patch
-
-    # Upstream fixes
-
-    # Fixes from Gentoo
-    patch -Np1 -i $SRC/chromium-138-nodejs-version-check.patch
-
-    # Allow libclang_rt.builtins from compiler-rt >= 16 to be used
-    patch -Np1 -i $SRC/compiler-rt-adjust-paths.patch
-
-    # Increase _FORTIFY_SOURCE level to match Arch's default flags
-    patch -Np1 -i $SRC/increase-fortify-level.patch
-
-    # https://crbug.com/456218403
-    patch -Np1 -i $SRC/chromium-145-fix-SYS_SECCOMP.patch
-
-    patch -Np1 -i $SRC/chromium-147-rust-1.95-bytemuck.patch
-
-    # enable widevine for arm64
-    patch -Np1 -i $SRC/enable-widevine-arm64.patch
-
-    # Fix issue about missing AVX functions
-    # Credit: https://github.com/ungoogled-software/ungoogled-chromium/pull/3837
-    patch -Np1 -i $SRC/chromium-150-revert-avx-flag-change.patch
-
-    # To unbundle simdutf
-    patch -Np1 -i $SRC/chromium-147-simdutf-8.0-base-char.patch
-
-    patch -Np1 -i $SRC/chromium-152-unbundle-minizip-undo-unicode.patch
-
-    patch -Np1 -i $SRC/chromium-152-unbundle-opus-devtools.patch
-
-    # Use system python3 instead of the hermetic cpython3 interpreter
-    # https://github.com/ungoogled-software/ungoogled-chromium/pull/3946
-    patch -Np1 -i $SRC/chromium-153-hermetic-python.patch
-
-    # third_party/iamf_tools includes vendored Opus via relative "include/opus.h"
-    # paths that only resolve against a real bundled Opus checkout; fix them up
-    # for the unbundled system Opus build
-    patch -Np1 -i $SRC/chromium-153-iamf-tools-unbundled-opus.patch
-
-    patch -Np1 -i $SRC/chromium-155-use-system-esbuild.patch
-
-    patch -Np1 -i $SRC/chromium-158-isolatedDeclarations.patch
-
-    # Work around TypeScript becoming a build dependency: disable tsgo for the
-    # WebUI and point devtools at the system tsc binary
-    # https://github.com/ungoogled-software/ungoogled-chromium/pull/3946
-    patch -Np1 -i $SRC/chromium-157-typescript.patch
-
-    patch -Np1 -i $SRC/chromium-158-revert-gn-check-includes.patch
+	# apply all patches in the source array
+	local src
+	for src in "${source[@]}"; do
+		src="${src%%::*}"
+		src="${src##*/}"
+		src="${src%.zst}"
+		[[ $src = *.patch ]] || continue
+		echo "==> Applying patch $src..."
+		patch -Np1 -i "$SRC/$src"
+	done
 
     # The unbundled brotli doesn't provide brotli:headers
     sed -i '/brotli:headers/ d' third_party/pdfium/core/fxcodec/BUILD.gn
