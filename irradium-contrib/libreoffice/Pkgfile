@@ -5,7 +5,7 @@
 # Optional: avahi coin-or-mp cups dconf gpgme kio lpsolve mariadb openldap postgresql python3-lxml qt6-multimedia sane valgrind
 
 name=libreoffice
-version=26.8.3.1
+version=26.8.4.1
 release=1
 pdfiumversion=8073
 skiaversion=m147-ad8ecedbfdef9f4ae4b1e73347b6dd56e6637d38
@@ -24,6 +24,7 @@ source=(https://downloadarchive.documentfoundation.org/libreoffice/old/$version/
   https://dev-www.libreoffice.org/src/skia-$skiaversion.tar.xz
   box2d.patch
   8927e95539463a027c6f28da2ac5ac46746cf1bd.patch
+  94074dbdbdc87e7ba0f0d844f1324fb3b6b12e8f.patch
   makefile.in.patch)
 
 # unpack_source() {{{
@@ -73,6 +74,7 @@ build() {
   patch -Np1 -i $SRC/makefile.in.patch
   patch -Np1 -i $SRC/box2d.patch
   patch -Np1 -i $SRC/8927e95539463a027c6f28da2ac5ac46746cf1bd.patch
+  patch -Np1 -i $SRC/94074dbdbdc87e7ba0f0d844f1324fb3b6b12e8f.patch
 
   sed -i 's:application/pdf;::g' sysui/desktop/menus/draw.desktop
   sed -i 's:text/plain;::g' sysui/desktop/menus/writer.desktop
