@@ -248,24 +248,31 @@ drwxr-xr-x	root/root	usr/share/icons/
 drwxr-xr-x	root/root	usr/share/icons/hicolor/
 drwxr-xr-x	root/root	usr/share/icons/hicolor/128x128/
 drwxr-xr-x	root/root	usr/share/icons/hicolor/128x128/apps/
+lrwxrwxrwx	root/root	usr/share/icons/hicolor/128x128/apps/chromium-browser.png -> chromium.png
 -rw-r--r--	root/root	usr/share/icons/hicolor/128x128/apps/chromium.png
 drwxr-xr-x	root/root	usr/share/icons/hicolor/16x16/
 drwxr-xr-x	root/root	usr/share/icons/hicolor/16x16/apps/
+lrwxrwxrwx	root/root	usr/share/icons/hicolor/16x16/apps/chromium-browser.png -> chromium.png
 -rw-r--r--	root/root	usr/share/icons/hicolor/16x16/apps/chromium.png
 drwxr-xr-x	root/root	usr/share/icons/hicolor/24x24/
 drwxr-xr-x	root/root	usr/share/icons/hicolor/24x24/apps/
+lrwxrwxrwx	root/root	usr/share/icons/hicolor/24x24/apps/chromium-browser.png -> chromium.png
 -rw-r--r--	root/root	usr/share/icons/hicolor/24x24/apps/chromium.png
 drwxr-xr-x	root/root	usr/share/icons/hicolor/256x256/
 drwxr-xr-x	root/root	usr/share/icons/hicolor/256x256/apps/
+lrwxrwxrwx	root/root	usr/share/icons/hicolor/256x256/apps/chromium-browser.png -> chromium.png
 -rw-r--r--	root/root	usr/share/icons/hicolor/256x256/apps/chromium.png
 drwxr-xr-x	root/root	usr/share/icons/hicolor/32x32/
 drwxr-xr-x	root/root	usr/share/icons/hicolor/32x32/apps/
+lrwxrwxrwx	root/root	usr/share/icons/hicolor/32x32/apps/chromium-browser.png -> chromium.png
 -rw-r--r--	root/root	usr/share/icons/hicolor/32x32/apps/chromium.png
 drwxr-xr-x	root/root	usr/share/icons/hicolor/48x48/
 drwxr-xr-x	root/root	usr/share/icons/hicolor/48x48/apps/
+lrwxrwxrwx	root/root	usr/share/icons/hicolor/48x48/apps/chromium-browser.png -> chromium.png
 -rw-r--r--	root/root	usr/share/icons/hicolor/48x48/apps/chromium.png
 drwxr-xr-x	root/root	usr/share/icons/hicolor/64x64/
 drwxr-xr-x	root/root	usr/share/icons/hicolor/64x64/apps/
+lrwxrwxrwx	root/root	usr/share/icons/hicolor/64x64/apps/chromium-browser.png -> chromium.png
 -rw-r--r--	root/root	usr/share/icons/hicolor/64x64/apps/chromium.png
 drwxr-xr-x	root/root	usr/share/man/
 drwxr-xr-x	root/root	usr/share/man/man1/
