@@ -16,7 +16,7 @@ f:add55fada3a9b2de27dbc93d19af3f86:mesa/README.md
 f:2ab3401fd57184feb7dd3c95d0cc19a4:mesa/.footprint.aarch64
 f:3739c2fa0d9ac084ef767ac581b1053d:mesa/.signature.aarch64
 f:bf6b9921216cdb9235770a93c75e6341:mesa/.signature.riscv64
-f:39a2dc90cfb153082365908c02e2a362:mesa/Pkgfile
+f:ffe46dc99491864f68869302507346dc:mesa/Pkgfile
 f:114814777824a1cf11ce559a1a3ec07f:mesa/.footprint.riscv64
 f:04c140ab415bea77eacd8c62fc39960e:xorg-xf86-video-fbdev/.footprint
 f:2b55e5edd7f68e865c39720c44dca1c1:xorg-xf86-video-fbdev/.signature
