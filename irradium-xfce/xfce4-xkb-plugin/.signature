@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/irradium-xfce.pub
-RWQ1yk7gkrBo0d9TplUj5rnLnjJH8Uc7qdimNx4NtmcXTUJwP1pQ6GE1fIQQLWHSxxLxt0gCmLLe/VAoHOhS3wimVAD/YUlQxws=
-SHA256 (Pkgfile) = dc7f1ec532c8cbfa74ee9764612e10978fd5472c8f1ff7a298eb622b211fd9d1
-SHA256 (.footprint) = 67aedf873a53ddf3202c53f8df891c0fc119a97ad49e86bdc14f1cf5ffc13879
-SHA256 (xfce4-xkb-plugin-0.9.0.tar.xz) = 7cd7f3626ef39dc4ce142b2f96ab7583cbea84b4c0352fbc9c9667faac0bdd12
+RWQ1yk7gkrBo0Y9vzirfOCEHUH4/Kmhwe34oybWPPWJhdS0B272UJLGPbODVNuKCm2SW4e1jPCruUE7bqQTXa1Lfn7kmkLf5Dgk=
+SHA256 (Pkgfile) = 44e531a2586f9c6c8a385ac2e3738c5f5766db1913e798cc74cd0e7903fe6fe4
+SHA256 (.footprint) = 785f5b406861a21ef6f1f2c81551e94e5949e003c764d00de32566b29c55f5a5
+SHA256 (xfce4-xkb-plugin-0.9.1.tar.xz) = 310372ed68bc6d772d3a647a1a56974a7b9590556614060ec72145e42cdb6007
