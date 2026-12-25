@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/irradium-xfce.pub
-RWQ1yk7gkrBo0SGWu2alkQBXXXGuwP+a4akTf1UknAa8SjIfJUJXDYe7DYe+8iHWigN+G6FLjhPPPnYAY52V0PyFyDaDRG7TlAE=
-SHA256 (Pkgfile) = d02c1515e8b5bf464b6c698837b152c6565c608f3aee10cf8fcd4b878fd60750
-SHA256 (.footprint) = 1cc428e1193c909e05a31131b803874384e012de8269c0b9181dec7271728cbc
-SHA256 (mousepad-0.7.0.tar.xz) = e86c59feb08126d4cace368432c16b2dee8e519aaca8a9d2b409ae1cdd200802
+RWQ1yk7gkrBo0YiD2PMclN+pr+rsdEjYqaKE7JFPKLRub25pvqnTJ6hllqJbon3X3Em35t1yLzodRGVgppc+LevNOl/kGdeb6QM=
+SHA256 (Pkgfile) = 6841d364eac1403c8cc28bb14c941bd54f417fccd8613f9824ea07dec176913f
+SHA256 (.footprint) = e0d2bfcdb2b0ca1cead444e5eb56e1678b96e01dd4338dd994577d385d300a3d
+SHA256 (mousepad-0.7.1.tar.xz) = c91ead8fda175c2b52e35fb81cf33bae8866cc19372d87913e2798cd86aa4a6e
