@@ -587,7 +587,7 @@ f:2d927be1f0915564986392ab396b6dfc:mac/.signature
 f:122a914a4d5d1f82315e2a7a88e53164:libfreehand/.footprint
 f:6b0fc9eca26869c7e85f8b5bd3137815:libfreehand/.signature
 f:b0642f0f4c8c600a0e4c123f55e7b80e:libfreehand/Pkgfile
-f:af808fc0a21c1ba8562ab6525c47aa83:librewolf/.signature.aarch64
+f:6c97e1b5a520091a11028b6667f47608:librewolf/.signature.aarch64
 f:9e641e37f46e51d4ea40c5b3d06a658a:librewolf/.footprint.aarch64
 f:d41d8cd98f00b204e9800998ecf8427e:librewolf/.signature.riscv64
 f:7de392f98bf702fbc10172413fe28835:librewolf/Pkgfile

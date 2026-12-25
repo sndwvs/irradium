@@ -1,8 +1,8 @@
 untrusted comment: verify with /etc/ports/irradium-contrib.pub
-RWTmT3d9kqan7pLBa6+4Y/bxLCKunipWCIdQzrIYb7+UGPIst5ctVqmtjaUQ9ZvIjLXAXOZnYWETbDXBFzXrfXRbmsW4qymSSAI=
-SHA256 (Pkgfile) = 37f562a383de3ce6ab7cc997373ee72fc1d4f615e147f6b0113744f8d889c927
+RWTmT3d9kqan7r175JRcKtrzWXm4/7xawTbmHDjxc0HZvPqqNk9VJJ9/nSaClMhkz76FHUGjDCgr9g+M3AfmA6gTcwSIYbxAJgc=
+SHA256 (Pkgfile) = fd62faddb2311654cb037079332c713edce37583e8df22ace93def998a2c8ce2
 SHA256 (.footprint.aarch64) = 0310e3a0298ec49de52d7d78b22b24bf161bb851de549276590d30e384408f0c
-SHA256 (librewolf-162.0-1.source.tar.gz) = a19a267b051e6f249454f95ef4d674e2a37d63656fe31a34f1cad66de8aa9834
+SHA256 (librewolf-162.0.1-1.source.tar.gz) = bd73aa4af5a317a8a138e7a7ae0930f410aabf562993be4729a4ad62ecef13a3
 SHA256 (librewolf.desktop) = 9627f0218dc9e816fc9ee9eb27b6538c4aa17803bcc9c4218c7ce725b2582b43
 SHA256 (fix-target-detection.patch) = 33199c6d64a2a775b4ede35aae84b95cef8476e8995a1d1b99eb65efb59008f4
 SHA256 (buffersurface.patch) = ff7cb812507a60b4499e5df046cfffcc09e7434d952ae61e069c7dfec2882a28
