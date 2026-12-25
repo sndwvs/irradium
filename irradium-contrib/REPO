@@ -419,7 +419,7 @@ f:cca42a21584d2e7a49baa60bb486c5d2:ungoogled-chromium/post-install
 f:92a79d9005b5bef511da9c853a9afb9c:ungoogled-chromium/chromium.default
 f:218fe7585674cf5d68a0d7c2e7281274:ungoogled-chromium/chromium.sh
 f:7dc39888e8afe21c0e691cd76b2c7f2e:ungoogled-chromium/.footprint
-f:f6abe3f47e0cefb552887089df908978:ungoogled-chromium/.signature
+f:f09b75e316ccf6daf4d27f0fff0af718:ungoogled-chromium/.signature
 f:c171c578fd3b0af7342a36c02972d6ed:ungoogled-chromium/patches/0001-Run-blink-bindings-generation-single-threaded.patch
 f:eaccde81e6ff3045858a7d18af7e091e:ungoogled-chromium/patches/0002-Fix-distcc.patch
 f:883f63f2765d2eea97565e7ddf5c1834:ungoogled-chromium/patches/chromium-138-nodejs-version-check.patch

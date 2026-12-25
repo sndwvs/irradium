@@ -1,6 +1,6 @@
 untrusted comment: verify with /etc/ports/irradium-contrib.pub
-RWTmT3d9kqan7lPPEcTjWfwo0i0Mq/QucnjdxTsAURd/qBa1p7eJRfY6apqBrLdNFuYgCDEJzg3YgEzChul+eDY/rJXRnLsP7wQ=
-SHA256 (Pkgfile) = 77187eaf96d84cc11624144c0ae2bcdf6ce77d74920f8b812221beea2c198931
+RWTmT3d9kqan7jwEMwWENXF08mN8NluI6KEQjS+oDbS5D8/eJFx3w//wSPxTqLvbYflf+z3WuE7bb1gf4D0eXfal1blpT/JJbQI=
+SHA256 (Pkgfile) = 2248733c5e8c4436d544c2c3f47eb1140a8dfd73b0ce11e965df218fe1eee0c7
 SHA256 (.footprint) = c098e4f0f15d7e003da5dd2d97dc981d50f9b0513fcd48883ec4f4aac86215a1
 SHA256 (chromium-159.0.8154.112.tar.xz) = 10e4991b2c524301fa4979ac2cb9af9fc60a5e4da99050bd092e8336e35ad992
 SHA256 (6cdbd6b427cbaf539e32c84d8df42a4830981304.tar.gz) = 2376952d2f79295aafcaddb192372212e8a589419db6ee490e558631e5ce896e
