@@ -1,6 +1,6 @@
 untrusted comment: verify with /etc/ports/irradium-xfce.pub
-RWQ1yk7gkrBo0XVezYs1RiKrsp7uFA7aBYFLRuaBxdk6pCVvvR7iwhcLJX5Dsio0XxN7X+XzqJKs8QIbRD5qE9C8xfMcb2Q6gQY=
-SHA256 (Pkgfile) = a90401e88d0b112eb8452763336d6ce60ac97d2de2baf7ac569b36ceae59c993
-SHA256 (.footprint) = 62b839434d4b098739324245545b31d1b2a7a94f7b40917144b34a29064a73cc
-SHA256 (xfce4-screensaver-4.20.2.tar.xz) = 5032f60a31df5e50a80512e301b595be5ea6a6bd762cdd95cacc24cbd29a01d7
+RWQ1yk7gkrBo0cwj5+oT2CMC2rsLT7SND/teH1cBe+yIukKdeH8F09FbMNxtXWkhkWoSGcM0hlgtE8s4h3+lsq9a7S7EHdh1uQY=
+SHA256 (Pkgfile) = 9585533b0de42a5962f9e74ae16b4240b567ea7a951ebe7c9505dd5a0955cb04
+SHA256 (.footprint) = 4f8aad4c1af502095e917c07c3a808198e4e81a93a3532b12495ef6c56e4b5f2
+SHA256 (xfce4-screensaver-4.20.3.tar.xz) = d7b2f68ce2512367e1d63333a571bc426938c315241bb9c611ab733ce0e002f0
 SHA256 (clarify-desc-in-xfce-settings.patch) = a82868d57f17d1fefd647ef495e3eeec716e43f73bbfd2976c4ae05df0e9006c
