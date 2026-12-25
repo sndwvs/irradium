@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/irradium-xfce.pub
-RWQ1yk7gkrBo0bGca4h616pCjPUHrf6DlNHvg1vXh8IVsezfASC602rYsPqlTtCD7Qy1SpKW3qRN5iZGcCZQufBJD/o/uedlEwA=
-SHA256 (Pkgfile) = 74a8e32801ec4e9e8b8a55d44c3cef760c8cff6eb162dd59c9bc155012e42c24
-SHA256 (.footprint) = 256d2303271e6659fa9d997ff49f0e4d80891ab0259b2ccfa8dadbd2a91b4c5a
-SHA256 (xfce4-taskmanager-1.6.0.tar.xz) = 29bdc7840ab8b9025f6c0e456a83a31090d1c9fd9e26b359baa4a4010cfb0b90
+RWQ1yk7gkrBo0TR5Y6zYd0OtyHHH3XAiSfpt6cWNz/6CKj35h+tcZhNVKlK5xGQPYHwxxiAi9vxEkuSpRwWedj1HMNOUMi2APAQ=
+SHA256 (Pkgfile) = 2a44254041bebb7a90dcba9dbcc08adbb05066d7c176c14e07849dfc30ce366e
+SHA256 (.footprint) = 4d194116c7c0380c5c58486f36d33caec16d0b91cd9c955f8b07b5a7b27b7d94
+SHA256 (xfce4-taskmanager-1.6.1.tar.xz) = cb219f564d32280beeccb2f8b76455e651e06769840d3804aa4818c21a4d76ab
