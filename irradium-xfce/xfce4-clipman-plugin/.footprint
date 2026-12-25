@@ -26,21 +26,27 @@ drwxr-xr-x	root/root	usr/share/icons/hicolor/
 drwxr-xr-x	root/root	usr/share/icons/hicolor/16x16/
 drwxr-xr-x	root/root	usr/share/icons/hicolor/16x16/apps/
 -rw-r--r--	root/root	usr/share/icons/hicolor/16x16/apps/clipman-symbolic.svg
+lrwxrwxrwx	root/root	usr/share/icons/hicolor/16x16/apps/clipman.png -> xfce4-clipman-plugin.png
 -rw-r--r--	root/root	usr/share/icons/hicolor/16x16/apps/xfce4-clipman-plugin.png
 drwxr-xr-x	root/root	usr/share/icons/hicolor/24x24/
 drwxr-xr-x	root/root	usr/share/icons/hicolor/24x24/apps/
+lrwxrwxrwx	root/root	usr/share/icons/hicolor/24x24/apps/clipman.png -> xfce4-clipman-plugin.png
 -rw-r--r--	root/root	usr/share/icons/hicolor/24x24/apps/xfce4-clipman-plugin.png
 drwxr-xr-x	root/root	usr/share/icons/hicolor/32x32/
 drwxr-xr-x	root/root	usr/share/icons/hicolor/32x32/apps/
+lrwxrwxrwx	root/root	usr/share/icons/hicolor/32x32/apps/clipman.png -> xfce4-clipman-plugin.png
 -rw-r--r--	root/root	usr/share/icons/hicolor/32x32/apps/xfce4-clipman-plugin.png
 drwxr-xr-x	root/root	usr/share/icons/hicolor/48x48/
 drwxr-xr-x	root/root	usr/share/icons/hicolor/48x48/apps/
+lrwxrwxrwx	root/root	usr/share/icons/hicolor/48x48/apps/clipman.png -> xfce4-clipman-plugin.png
 -rw-r--r--	root/root	usr/share/icons/hicolor/48x48/apps/xfce4-clipman-plugin.png
 drwxr-xr-x	root/root	usr/share/icons/hicolor/64x64/
 drwxr-xr-x	root/root	usr/share/icons/hicolor/64x64/apps/
+lrwxrwxrwx	root/root	usr/share/icons/hicolor/64x64/apps/clipman.png -> xfce4-clipman-plugin.png
 -rw-r--r--	root/root	usr/share/icons/hicolor/64x64/apps/xfce4-clipman-plugin.png
 drwxr-xr-x	root/root	usr/share/icons/hicolor/scalable/
 drwxr-xr-x	root/root	usr/share/icons/hicolor/scalable/apps/
+lrwxrwxrwx	root/root	usr/share/icons/hicolor/scalable/apps/clipman.svg -> xfce4-clipman-plugin.svg
 -rw-r--r--	root/root	usr/share/icons/hicolor/scalable/apps/xfce4-clipman-plugin.svg
 drwxr-xr-x	root/root	usr/share/locale/
 drwxr-xr-x	root/root	usr/share/locale/ar/
@@ -73,6 +79,9 @@ drwxr-xr-x	root/root	usr/share/locale/el/LC_MESSAGES/
 drwxr-xr-x	root/root	usr/share/locale/en_AU/
 drwxr-xr-x	root/root	usr/share/locale/en_AU/LC_MESSAGES/
 -rw-r--r--	root/root	usr/share/locale/en_AU/LC_MESSAGES/xfce4-clipman-plugin.mo
+drwxr-xr-x	root/root	usr/share/locale/en_CA/
+drwxr-xr-x	root/root	usr/share/locale/en_CA/LC_MESSAGES/
+-rw-r--r--	root/root	usr/share/locale/en_CA/LC_MESSAGES/xfce4-clipman-plugin.mo
 drwxr-xr-x	root/root	usr/share/locale/en_GB/
 drwxr-xr-x	root/root	usr/share/locale/en_GB/LC_MESSAGES/
 -rw-r--r--	root/root	usr/share/locale/en_GB/LC_MESSAGES/xfce4-clipman-plugin.mo
@@ -124,12 +133,18 @@ drwxr-xr-x	root/root	usr/share/locale/it/LC_MESSAGES/
 drwxr-xr-x	root/root	usr/share/locale/ja/
 drwxr-xr-x	root/root	usr/share/locale/ja/LC_MESSAGES/
 -rw-r--r--	root/root	usr/share/locale/ja/LC_MESSAGES/xfce4-clipman-plugin.mo
+drwxr-xr-x	root/root	usr/share/locale/ka/
+drwxr-xr-x	root/root	usr/share/locale/ka/LC_MESSAGES/
+-rw-r--r--	root/root	usr/share/locale/ka/LC_MESSAGES/xfce4-clipman-plugin.mo
 drwxr-xr-x	root/root	usr/share/locale/kk/
 drwxr-xr-x	root/root	usr/share/locale/kk/LC_MESSAGES/
 -rw-r--r--	root/root	usr/share/locale/kk/LC_MESSAGES/xfce4-clipman-plugin.mo
 drwxr-xr-x	root/root	usr/share/locale/ko/
 drwxr-xr-x	root/root	usr/share/locale/ko/LC_MESSAGES/
 -rw-r--r--	root/root	usr/share/locale/ko/LC_MESSAGES/xfce4-clipman-plugin.mo
+drwxr-xr-x	root/root	usr/share/locale/lo/
+drwxr-xr-x	root/root	usr/share/locale/lo/LC_MESSAGES/
+-rw-r--r--	root/root	usr/share/locale/lo/LC_MESSAGES/xfce4-clipman-plugin.mo
 drwxr-xr-x	root/root	usr/share/locale/lt/
 drwxr-xr-x	root/root	usr/share/locale/lt/LC_MESSAGES/
 -rw-r--r--	root/root	usr/share/locale/lt/LC_MESSAGES/xfce4-clipman-plugin.mo

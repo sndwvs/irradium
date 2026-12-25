@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/irradium-xfce.pub
-RWQ1yk7gkrBo0c9Y4H6DLVzJAxS5pyW+SRIZ9I64CqbGYPaLM9x6oCb2mSQ1B6Pomy47FLs8DxzncUDAzTYYuz9vgzmrW16XngQ=
-SHA256 (Pkgfile) = bcb4354853885947235bb414f1679c0068c7712a15c958b50ddc7d401ca9e785
-SHA256 (.footprint) = 7399dd1796cc29834be003108e9f546bc7c3715f907c03552a767f3490eab81f
-SHA256 (xfce4-clipman-plugin-1.7.0.tar.xz) = 903302c3070a951d44ee17a84fa3cf21d36c6787678af8fbfc79e469fd00cb46
+RWQ1yk7gkrBo0QC5cAtLDBER0koy2hiLMUuz5kSsN4Ql3CEDN9SeDWG4lUXYCxyjeUonwD8h/+7QiYeWlAFdj/1B4NKlysJyrgo=
+SHA256 (Pkgfile) = 3616b49dd7f655d9c38d8986d812c04db5adb618a91b19e90e126fc2557062f3
+SHA256 (.footprint) = 67bd8e4beac96a88fcd7f686f2c6b35c7e10585b8224874fca82ec9a31608c1a
+SHA256 (xfce4-clipman-plugin-1.7.1.tar.xz) = 2543f4b155989c2661f0b389ed419346cd8ec3e53fc435d8356df819fca14a37
