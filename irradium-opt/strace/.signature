@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/irradium-opt.pub
-RWRxRnTWECCiCbDrrqNErXAvyP/O1IStVtcg4ZvM7m5BKzgNQSaaeuvLdeynj9C6wewxVml7OTZpSVCgMJl+sUMfTIPS4H2b1w8=
-SHA256 (Pkgfile) = b56d1f4a672ca16a03bea36ec5e4ae70c54135c24b65780608f79be304df991d
+RWRxRnTWECCiCTLaVyBWy2W9Myphyub6M/KO7ZxQ5PixLCkkenT5mQRcXbFa5+PuWEoAwvFhvs/tcOBT1keEYJEJIYK7dXm3XAQ=
+SHA256 (Pkgfile) = 1e2806992a2a5e239b8c06de5f9f396fd83aff33fa9f36a8d6d26d09a15b9791
 SHA256 (.footprint) = e14e788dcb9ecc1d6032e5f936c71f5e7a4fe3e64d07d728d811a7b0444c416e
-SHA256 (strace-7.3.tar.xz) = 529634c40910895a9a1f3c5c1e65da2ca9ed72fb158dfc4bcc89efdf05e39b72
+SHA256 (strace-7.4.tar.xz) = 0f25f761009ddf1da342570ee30ebcda48306a30a88c3689aa99f7ee8f4ec2b4

@@ -231,7 +231,7 @@ f:75d738e22b08eb4035dd8a900ca2c598:compiler-rt/.signature.aarch64
 f:dc5b8e05df9a72f80b05245cfafc0b7a:compiler-rt/.footprint.riscv64
 f:aeb54d6af78c7bfecda69ebb2bd158f7:compiler-rt/.signature.riscv64
 f:43c41a42e7efa748d39fed7285f9232e:strace/.footprint
-f:d89e3bb323eb51efca329e5e1f115e1f:strace/.signature
+f:7661200b355861869ab930e74a35b437:strace/.signature
 f:654241f7509369d8f15d086c958ccd49:strace/Pkgfile
 f:04bfe83b567177ceb62c5a8be4ef3de4:libjpeg-turbo/.footprint
 f:69c6084039a829b14986561d2c0fbfb9:libjpeg-turbo/.signature
