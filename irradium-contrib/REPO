@@ -324,7 +324,7 @@ f:ec979f1fd34baed48c88404709da46a2:libreoffice/.footprint.aarch64
 f:71a5aff1ee942ddebe37af5430731cc2:libreoffice/README.md
 f:b3953ee4921f5d0dff821e946c477b85:libreoffice/makefile.in.patch
 f:a82b0b148ec4520154549ef267f5afae:libreoffice/.footprint.riscv64
-f:82e0351a03bb3f165becc8a9bf3ccb6a:libreoffice/.signature.aarch64
+f:2c97bdd93be1cccebcd06b33c0f0dbe1:libreoffice/.signature.aarch64
 f:9dc7f92cb02d09cf46e6c0b232db7f26:libreoffice/.signature.riscv64
 f:f3fdd2092a4f3e5208b35a1ed80abbd9:libreoffice/Pkgfile
 f:7ed12ba8fb62a67871317172bcae0d3c:libreoffice/box2d.patch
