@@ -212,7 +212,7 @@ f:63298fc667a9ba67c138866359e4b99e:firefox/fix-target-detection.patch
 f:eb5e46465a88148b6cd781237e350b1d:firefox/.footprint.riscv64
 f:c45bb7754e1e93022297e6c8f9bbb3eb:firefox/.footprint.aarch64
 f:a01d2d814c92fafd751db39315726e62:firefox/.signature.aarch64
-f:ec7807884d60b884532d1b2704f7fe0c:firefox/.signature.riscv64
+f:714d3ba211990b2fdf36c4b8d53b3454:firefox/.signature.riscv64
 f:d1bfaef52b227b90ef75a561f58f900b:firefox/Pkgfile
 f:9e4edaa83f1ac1fe3f6d7faecd352111:firefox/buffersurface.patch
 f:3889f1159306a10cd729de5595bb2be7:freerdp/.footprint
