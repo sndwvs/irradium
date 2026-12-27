@@ -134,15 +134,15 @@ f:0f5c35ebfe940321c525b191b18a83f0:xfconf/.footprint
 f:14147f1ad86578e8dfb6a89bf874410f:xfconf/.signature
 f:bda2334318febcc10a038982af18fdd0:xfdesktop/.footprint
 f:fb3c8af503cb4bd504c6bbd5b3193cbc:xfdesktop/.signature
-f:726f6cce8adbc3bd24731a8e8350ee28:xfdesktop/Pkgfile
+f:e5f608ebde0960266586b825a5fde33b:xfdesktop/Pkgfile
 f:f41488fea2601c2f47a491f0a42aa4dc:xfwm4/.footprint
 f:1d04f43063ccb7f69e522a328edc0e9b:xfwm4/xinitrc.xfce
 f:364fa23fa38d602049e53272823e16d5:xfwm4/.signature
 f:dec88d3b113e71c7f4667b128be9fa10:xfwm4/Pkgfile
 f:d32239bcb673463ab874e80d47fae504:COPYING
 f:786281391b8c06be6353a11ee2725c1c:libxfce4windowing/.footprint
-f:b5acf6bc7a24a96dc9879ec811734b63:libxfce4windowing/Pkgfile
 f:7d9b460495645588acd177c1244c6bde:libxfce4windowing/.signature
+f:b5acf6bc7a24a96dc9879ec811734b63:libxfce4windowing/Pkgfile
 f:c63616d7afc51eea1dfc22e65a408701:xfce4-mixer/.footprint
 f:a144900c536cf74e05a1f4b5f7026889:xfce4-mixer/.signature
 f:226969244de636a486908ff8de9a675a:xfce4-mixer/Pkgfile
