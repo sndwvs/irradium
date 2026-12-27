@@ -1,7 +1,7 @@
 untrusted comment: verify with /etc/ports/irradium-xfce.pub
-RWQ1yk7gkrBo0VYksBQRnGfBNw1W1P5lSlQ2Szlpyij2yvmaZZTf8cGMgoybftt6KXc1VKUFwUCdwFFKJ+RY59t8FblZGcF9hwg=
-SHA256 (Pkgfile) = f347f8d09295f5c40d042ad083b2d1b4b0132156e56f61e2383803a5d2d31826
+RWQ1yk7gkrBo0VS82NVDps1euqA+NFs4FrXfzBu87nvUHcZqLe60PGKM4Wq5WOLUYp3ESOlIrRG64F+EZOuE299yo+P1XbRmDwU=
+SHA256 (Pkgfile) = d2c2e8a119e5a30210d6bcc4944248d86cd8771458d1bb414b57b706f6601f53
 SHA256 (.footprint) = 0bdc88ce914d6a0a306a870031720689b2c50833df50426330f3d3dccf6783c0
-SHA256 (xfce4-session-4.20.4.tar.bz2) = 805c373378d080754d69dd2f20db95cdc066c89a4f024a41435ca0d66571c402
+SHA256 (xfce4-session-4.20.5.tar.bz2) = 822164c8619f9fcf23e07f6a0141da5b34b93238cf176bd4c4e35b1eb1ecb119
 SHA256 (use-xfss-by-default-in-xfce.patch.gz) = 9e98b456d083c9345f3f709a2ef67c5cb30922e83eef78ba26595311ea392101
 SHA256 (xfce4-session.labwc.session.diff) = ec979afc4b366f6306eed4eee7073b94c2cdd3593950b07f62c8cb1cd4fa4c2d
