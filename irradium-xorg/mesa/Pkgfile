@@ -6,7 +6,7 @@
 
 name=mesa
 version=26.3.3
-release=1
+release=2
 source=(https://archive.mesa3d.org/$name-$version.tar.xz
     patches/0002-mesa-23.3.0-rc4-panfrost-enable-gl3-by-default.patch
     patches/0003-mesa-20.3.0-meson-radeon-arm-riscv-ppc.patch
@@ -58,7 +58,7 @@ build() {
         -D llvm=enabled \
         -D shared-llvm=enabled \
         -D gbm=enabled \
-        -D gles1=disabled \
+        -D gles1=enabled \
         -D gles2=enabled \
         -D glx=dri \
         -D gallium-drivers=${PKGMK_MESA_GALLIUM}auto,r300,r600,radeonsi,svga,virgl,freedreno,etnaviv,tegra,lima,panfrost,v3d,vc4 \
