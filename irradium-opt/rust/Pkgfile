@@ -5,11 +5,11 @@
 # Optional: clang libgit2 polly sccache
 
 name=rust
-version=1.100.1
-_date=2026-10-01
-_rustc=1.99.0
+version=1.101.0
+_date=2026-11-12
+_rustc=1.100.0
 _cargo=$_rustc
-release=2
+release=1
 
 ARCH=$(uname -m)
 BABI="gnu"
@@ -88,7 +88,7 @@ build() {
 
 cat <<- EOF > $SRC/bootstrap.toml
 profile = "dist"
-change-id = 162423
+change-id = 163731
 
 [llvm]
 download-ci-llvm = false
@@ -121,6 +121,7 @@ tools = ["cargo",
   "clippy",
   "rustfmt",
   "analysis",
+  "src",
   "rust-demangler",
   "rust-analyzer",
   "rust-analyzer-proc-macro-srv",
@@ -205,6 +206,7 @@ EOF
     export RUSTFLAGS+=' -A dead_code'
 
     unset CFLAGS CXXFLAGS
+    unset RUSTFLAGS CARGO_ENCODED_RUSTFLAGS RUSTC_BOOTSTRAP CARGO_INCREMENTAL RUSTC_WRAPPER
 
     { [ ! -e /usr/include/libssh2.h ] ||
         export LIBSSH2_SYS_USE_PKG_CONFIG=1; }
