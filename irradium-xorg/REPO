@@ -13,8 +13,8 @@ f:847b650deaf22549bb603defd82308ee:mesa/patches/0007-enable-vulkan-video-decode.
 f:67d369814433922d87e2ffb2ecef5aff:mesa/patches/0008-mesa-26.0-missing-include.patch
 f:2dc51bc65b49c5012e662a2dd9c91e6b:mesa/patches/0009-mesa-25.2-aarch64-compile.patch
 f:add55fada3a9b2de27dbc93d19af3f86:mesa/README.md
-f:3d5de7fd4a3f18a6fa0d55e4249eb27b:mesa/.footprint.aarch64
-f:82e58475189355506319336f750be4da:mesa/.signature.aarch64
+f:fe415857b50e45f3d0486dc5f7bf9ef8:mesa/.footprint.aarch64
+f:868168806ab0021b06478018db33b75c:mesa/.signature.aarch64
 f:92a060104cec029820a8ffcfb82869fa:mesa/.signature.riscv64
 f:1a66ab5f52cc0e90cd29f5f7c47a133d:mesa/Pkgfile
 f:58357bcb1dadd964d4f8d7dc63264793:mesa/.footprint.riscv64
