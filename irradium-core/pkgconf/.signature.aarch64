@@ -1,8 +1,8 @@
 untrusted comment: verify with /etc/ports/irradium-core.pub
-RWQAwxvZoACtGAVbtZ234yQlvTihmjMbQ0uTPCvDy7ShBdVnwwYXM8LppMVvm9gwV690d5BLVt+vlbj9upSE8CFDnxT16rBPVgI=
-SHA256 (Pkgfile) = 5c7f20b5378e165f588ff7e531abcb6bf65e4f6de7eaa4573534433a7d741182
+RWQAwxvZoACtGJBeWn+CZgebMMyhVkNqlhsJgxdPqX0wGs86cGnBrHR3JzqJC8Csyhvl1BSBMbOGnxAW47FAYRmdVpMqBtUoGAQ=
+SHA256 (Pkgfile) = 173064993190d42aff7c2f655a70781cdfdb5380aee8d34a934c3f12a74973d4
 SHA256 (.footprint.aarch64) = c1e9e59674711ebaeea4e36875b0f4c642a76d77b94e8e8a101ac7cf16c07a31
-SHA256 (pkgconf-3.0.11.tar.xz) = d0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4
+SHA256 (pkgconf-3.0.12.tar.xz) = 0f97be8a3e716e5fb8b9269dc66585a5904a51e85086c160d37d4d5f7cd1c2df
 SHA256 (riscv64-unknown-linux-gnu.personality) = bdcb5b5071233817290b2a3857ab4ab0a1be7b6cf9da74dfc2291756f3216d41
 SHA256 (aarch64-unknown-linux-gnu.personality) = 8a24362b483e4aec30f1bbea938906d1dd394db6afae2952ee8518a67e94ef08
 SHA256 (x86_64-pc-linux-gnu.personality) = c8297817ba0b57d003878db247ff34b4c47a7594c9f67dcfe8ff8d6567956cd5
