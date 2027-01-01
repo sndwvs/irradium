@@ -818,8 +818,8 @@ f:deb2d2e5ff0682ba89096c3688a3c0d6:python3-hatch-nodejs-version/Pkgfile
 f:e824f5082adf33ab1ed45ce8c9da5c22:python3-pymdown-extensions/.footprint
 f:e2274e04dc583008906d51a64e7d9c2a:python3-pymdown-extensions/.signature
 f:5afdfaa1ab55f03ccb50050088023249:python3-pymdown-extensions/Pkgfile
-f:fda8484e040c846ef1cb8790f4441f0e:xmlsec/.footprint
-f:71f77b164146448b64c552ec723ed4aa:xmlsec/.signature
+f:504716ac6f2b791abd28ead98a2dfe2b:xmlsec/.footprint
+f:319442e698dde139eaf0b965951d4bbf:xmlsec/.signature
 f:1650fe48b7dc08fb377f5c421efb3621:xmlsec/Pkgfile
 f:05c76dbeed222db2469236fa5d68cf6c:zabbix-frontend/Pkgfile
 f:1e83b334c6d494f81a7cf87bb2728f57:zabbix-frontend/.footprint
