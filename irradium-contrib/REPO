@@ -234,8 +234,8 @@ f:e6a4989903d97435de05de8354fa60a1:go/.footprint.aarch64
 f:90897c374ed05ebb9e06e0dbf04b0ed0:go/.signature.aarch64
 f:d1f0b1f9393cdfd5a9957c8b57698582:go/.footprint.riscv64
 f:c67eb7c8dac0714c9eb2da1b2664a829:go/.signature.riscv64
-f:10ca5085e0dfb78c27e12b84d010c9ae:gtest/.footprint
-f:32eb7c972f06f9cb5409a0e5094a69af:gtest/.signature
+f:3cf0c6ce84e5df72dd2600536709b47f:gtest/.footprint
+f:e2d5b4aecee8ed158b4ea40d2ba87ddc:gtest/.signature
 f:53a6b14b52152f93a1acc464ca43a1f5:gtest/Pkgfile
 f:b260a94ab9857f2a7ccf1e20b55278bd:gtk-engine-murrine/.footprint
 f:86d8b00014eadb80bf3209ce6edc82c2:gtk-engine-murrine/.signature
