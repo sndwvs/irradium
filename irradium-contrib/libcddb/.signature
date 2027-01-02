@@ -1,5 +1,6 @@
-untrusted comment: verify with /etc/ports/contrib.pub
-RWSagIOpLGJF38GLKkPy6ta0HYUzFK/7nHcN3AHNpXwmq6EaJUcaqwHL7/TYIMDf/e1VDgyZV1LCprGdLuMB0UMihUQ4Ck+J2g8=
-SHA256 (Pkgfile) = ac0c30452c6d55844ec810e011c54a9589b133c0886c9d613cb42b6451d66720
+untrusted comment: verify with /etc/ports/irradium-contrib.pub
+RWTmT3d9kqan7hE04GDtKzQaMECutMXfU1kcEmfZ0LfXFk0A/IIeekYpbqIZD+AAfaqypZ4laBcx8y+3vzXJMf6sGasr+7pHkwU=
+SHA256 (Pkgfile) = 0c76436c8e9bf10dd3ebf37b75f1dc5232f2587f1b99c6b248d4a30a66b63340
 SHA256 (.footprint) = 165cd8bd9fbcfca11c66aaf56f023245e94355ba1c0d2f3e9778ae64daf1b9e2
 SHA256 (libcddb-1.3.2.tar.bz2) = 35ce0ee1741ea38def304ddfe84a958901413aa829698357f0bee5bb8f0a223b
+SHA256 (pointer-types.patch) = 81f4b88b0bc79d3dde6786608a9678105fd1e3e6cc4ef651b002af48700db4d3
