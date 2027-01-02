@@ -1,5 +1,8 @@
 drwxr-xr-x	root/root	usr/
 drwxr-xr-x	root/root	usr/bin/
+-rwxr-xr-x	root/root	usr/bin/kmpp_ctrl_test
+-rwxr-xr-x	root/root	usr/bin/kmpp_vdec_test
+-rwxr-xr-x	root/root	usr/bin/kmpp_venc_test
 -rwxr-xr-x	root/root	usr/bin/mpi_dec_mt_test
 -rwxr-xr-x	root/root	usr/bin/mpi_dec_multi_test
 -rwxr-xr-x	root/root	usr/bin/mpi_dec_nt_test
@@ -7,10 +10,12 @@ drwxr-xr-x	root/root	usr/bin/
 -rwxr-xr-x	root/root	usr/bin/mpi_enc_mt_test
 -rwxr-xr-x	root/root	usr/bin/mpi_enc_test
 -rwxr-xr-x	root/root	usr/bin/mpi_rc2_test
+-rwxr-xr-x	root/root	usr/bin/mpp_enc_frm_cfg_test
 -rwxr-xr-x	root/root	usr/bin/mpp_info_test
 -rwxr-xr-x	root/root	usr/bin/vpu_api_test
 drwxr-xr-x	root/root	usr/include/
 drwxr-xr-x	root/root	usr/include/rockchip/
+-rw-r--r--	root/root	usr/include/rockchip/mpp_bit.h
 -rw-r--r--	root/root	usr/include/rockchip/mpp_buffer.h
 -rw-r--r--	root/root	usr/include/rockchip/mpp_compat.h
 -rw-r--r--	root/root	usr/include/rockchip/mpp_err.h
@@ -22,6 +27,7 @@ drwxr-xr-x	root/root	usr/include/rockchip/
 -rw-r--r--	root/root	usr/include/rockchip/mpp_rc_api.h
 -rw-r--r--	root/root	usr/include/rockchip/mpp_rc_defs.h
 -rw-r--r--	root/root	usr/include/rockchip/mpp_sys_cfg.h
+-rw-r--r--	root/root	usr/include/rockchip/mpp_sys_cfg_st.h
 -rw-r--r--	root/root	usr/include/rockchip/mpp_task.h
 -rw-r--r--	root/root	usr/include/rockchip/rk_hdr_meta_com.h
 -rw-r--r--	root/root	usr/include/rockchip/rk_mpi.h
@@ -30,8 +36,10 @@ drwxr-xr-x	root/root	usr/include/rockchip/
 -rw-r--r--	root/root	usr/include/rockchip/rk_type.h
 -rw-r--r--	root/root	usr/include/rockchip/rk_vdec_cfg.h
 -rw-r--r--	root/root	usr/include/rockchip/rk_vdec_cmd.h
+-rw-r--r--	root/root	usr/include/rockchip/rk_vdec_kcfg.h
 -rw-r--r--	root/root	usr/include/rockchip/rk_venc_cfg.h
 -rw-r--r--	root/root	usr/include/rockchip/rk_venc_cmd.h
+-rw-r--r--	root/root	usr/include/rockchip/rk_venc_kcfg.h
 -rw-r--r--	root/root	usr/include/rockchip/rk_venc_rc.h
 -rw-r--r--	root/root	usr/include/rockchip/rk_venc_ref.h
 -rw-r--r--	root/root	usr/include/rockchip/vpu.h
