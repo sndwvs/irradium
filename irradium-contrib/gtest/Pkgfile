@@ -10,11 +10,11 @@ source=(https://github.com/google/googletest/archive/v$version.tar.gz)
 
 build() {
     cmake -S googletest-$version -B build -G Ninja \
-        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_BUILD_TYPE=MinSizeRel \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
-        -DBUILD_SHARED_LIBS=On \
         -DPYTHON_EXECUTABLE=python3 \
+        -DBUILD_SHARED_LIBS=ON \
         -Dgtest_build_tests=ON \
         -DBUILD_GMOCK=ON
     cmake --build build
